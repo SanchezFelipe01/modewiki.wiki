@@ -6,3 +6,12 @@ SQL (Structured Query Language) es un lenguaje para la consulta y administració
 
 ### ¿Por qué usar SQL?
 
+
+### Sintaxis de SQL
+
+#### Crear Tablas
+
+#### Definir Atributos
+
+#### Definir Llaves primarias
+
