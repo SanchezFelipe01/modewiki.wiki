@@ -1,23 +1,28 @@
-## Sobre la notación de Chen
+# Sobre la notación de Chen
 
 Es notación fue propuesta por Peter Chen en el año XXXX con el fin de XXXXXXX y es la notación más popular......
 
-### Entidades
+1. #### Entidades
 
-Las entidades en esta notación se representan mediante rectángulos.....
+        Las entidades en esta notación se representan mediante rectángulos con su nombre dentro de ellos. 
 
-### Atributos
+        Las **entidades débiles** se presentan con dos rectángulos encerrando el nombre de la entidad.
 
-Los atributos se pitan como óvalos .......
 
-### Relaciones
+2. #### Atributos
+
+        Los atributos se pitan como óvalos que contienen en su interior el nombre.
+
+        Las claves primarias tienen su nombre subrayado.
+
+3. #### Relaciones
 
 Las relaciones se pueden dar entre una entidad consigo misma, dos o más entidades.....
 
-### Cardinalidades
+4. #### Cardinalidades
 
 Las cardinalidades se representan de la siguiente manera....
 
-### Roles
+5. #### Roles
 
 Los roles en la notación de Chen se muestran de la siguiente manera......
