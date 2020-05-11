@@ -1,6 +1,6 @@
 # Guía Básica Diseño de Bases de Datos
 
-La **modewiki** es un espacio de consulta que permita navegar a través de las definiciones y explicación de los conceptos básicos en el diseño de bases de datos explorados durante el curso _Modelado de sistemas de información_ en la universidad Icesi.
+La **modewiki** es un espacio de consulta que permita navegar a través de las definiciones y explicación de los conceptos básicos en el diseño de bases de datos explorados durante el curso _Modelado de sistemas de información_ en la _universidad Icesi_.
 
 ## Objetivos
 
