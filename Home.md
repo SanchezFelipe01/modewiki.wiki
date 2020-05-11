@@ -2,7 +2,7 @@
 
 La **modewiki** es un espacio de consulta que permita navegar a través de las definiciones y explicación de los conceptos básicos en el diseño de bases de datos explorados durante el curso _Modelado de sistemas de información_ en la universidad Icesi.
 
-##Objetivos
+## Objetivos
 
 Con esta wiki se busca de manera ordenada y sencilla:
 
