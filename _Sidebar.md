@@ -1,6 +1,6 @@
 Home
 
-El Proceso global para el diseño de una base de datos
+ [El Proceso global para el diseño de una base de datos] (El Proceso global para el diseño de una base de datos)
 
 El modelo conceptual: elementos.
 
