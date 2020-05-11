@@ -1,6 +1,14 @@
 ## ¿Cómo se empieza a diseñar una base de datos?
 
-Una base de datos sigue un ciclo de vida 
+En términos generales una base de datos sigue un ciclo de vida que se compone de 4 momentos:
+
+**1. Creación** este momento inicia desde el instante en que se reconoce una o varias necesidades en la organización para almacenar algún tipo de información, estas deben ser estudiadas de manera detenida ya que de ellas surgen los _requerimientos de información_ que a su vez determinarán propósito y objetivos de la base de datos. los _requerimientos de información_ requieren de un proceso formal que busca definir de manera específica y clara como se debe almacenar y gestionar la información teniendo en cuenta las _formalidades_ y _restricciones_ que posee la organización.
+
+**2. Diseño lógico**: este momento inicia una vez se tienen claro los _requerimientos de información_, ahora se continua con el diseño del comportamiento de la base de datos que incluye principalmente: la definición de un esquema global
+
+3. Diseño físico:
+
+4. Implementación:
 
 
 ## Motivación: ¿por qué usar bases de datos?
