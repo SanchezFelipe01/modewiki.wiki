@@ -1,1 +1,1 @@
-Desarrollado por [Felipe Sanchez](https://github.com/SanchezFelipe01) y [Juan Valencia](https://github.com/backtojuan). All rights reserved 2020.
+Desarrollado por [Luis Felipe Sanchez](https://github.com/SanchezFelipe01) y [Juan José Valencia](https://github.com/backtojuan).
