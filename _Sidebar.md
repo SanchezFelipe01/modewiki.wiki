@@ -14,10 +14,6 @@
 
 [Diferencias en el uso de las notaciones](https://github.com/SanchezFelipe01/modewiki/wiki/Definici%C3%B3n-de-modelos-conceptuales:-diferencias-en-el-uso-de-las-notaciones)
 
-## ESTÁNDARES
-
-[Listado: estándares de nombrado](https://github.com/SanchezFelipe01/modewiki/wiki/Listado:-est%C3%A1ndares-de-nombrado)
-
 ## MODELO RELACIONAL
 
 [El modelo relacional: elementos](https://github.com/SanchezFelipe01/modewiki/wiki/El-modelo-relacional:-elementos)
