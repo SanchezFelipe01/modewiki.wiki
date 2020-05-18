@@ -10,7 +10,6 @@ En términos generales una base de datos sigue un ciclo de vida que se compone d
 
 4. Implementación:
 
-
 ## Motivación: ¿por qué usar bases de datos?
 
 Las bases de datos son herramientas que nos ayudan tanto a almacenar información como gestionarla, pero su importancia radica principalmente en:
@@ -19,3 +18,9 @@ Las bases de datos son herramientas que nos ayudan tanto a almacenar informació
 2. Integración de datos: almacenan los datos en un solo lugar.
 3. Fácil manipulación: permiten realizar de manera más sencilla procesos de interés sobre los datos como actualizaciones o consultas.  
 4. Mayor significado: permiten disminuir la redundancia.
+
+###Fuentes
+```sh
+- Teorey T. Lightstone S. Nadeau T. Jagadish H.V. *Database modeling and design: logical design*,quinta edición, 1998. Cap 1, pag 3-9
+- Mapa mental de clase: https://drive.google.com/open?id=1hK6xDvfi2nFy8NCFo7Uar5n-vJzZ54oP
+```
