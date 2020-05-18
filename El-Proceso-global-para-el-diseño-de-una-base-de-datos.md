@@ -6,11 +6,16 @@ En términos generales una _base de datos_ sigue un _ciclo de vida_ que se compo
 
 **2. Diseño lógico**: este momento inicia una vez se tienen claro los requerimientos de información, ahora se continua con el _diseño del comportamiento_ de la base de datos que incluye principalmente: 
 
-2.1. la definición de un _esquema global_, que tiene como objetivo poder trazar un primer acercamiento del desarrollo de los requerimientos de la información a través de elementos que ayuden a traducirlos y poderlos comprender totalmente. Entre estos elementos se encuentra: 
+   2.1. la definición de un _esquema global_, que tiene como objetivo poder trazar un primer acercamiento del desarrollo 
+   de los requerimientos de la información a través de elementos que ayuden a traducirlos y poderlos comprender 
+   totalmente. Entre estos elementos se encuentra: 
 
-- la _definición de dominios_ que incluye la definición de los _tipos de datos_ y _valores permitidos_.
-- el _modelo conceptual_ que incluye el desarrollo de un diagrama que permita visualizar la interacción entre los participantes de la información. Este puede ser desarrollado en lenguajes de modelado como **ER** (por sus siglás en inglés Entity Relationship) o **UML** (por sus siglás en inglés Unified Modeling Language).
-- el _modelo relacional_ que incluye la transformación del modelo conceptual a un modelo que especifica las relaciones de la información con la ayuda de la teoría de predicados y conjuntos.
+   - la _definición de dominios_ que incluye la definición de los _tipos de datos_ y _valores permitidos_.
+   - el _modelo conceptual_ que incluye el desarrollo de un diagrama que permita visualizar la interacción entre los 
+   participantes de la información. Este puede ser desarrollado en lenguajes de modelado como **ER** (por sus siglás en 
+   inglés Entity Relationship) o **UML** (por sus siglás en inglés Unified Modeling Language).
+   - el _modelo relacional_ que incluye la transformación del modelo conceptual a un modelo que especifica las relaciones 
+   de la información con la ayuda de la teoría de predicados y conjuntos.
 
 **3. Diseño físico**: este momento inicia una vez se ha terminado con el diseño lógico, buscando optimizar el _desempeño_ de la base de datos para dar lugar a una mejora de su eficiencia. 
 
