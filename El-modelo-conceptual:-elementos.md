@@ -26,7 +26,23 @@ Teniendo en cuenta el ejemplo de ilustración, a continuación se menciona algun
 Los atributos especifican la información de la entidad. Son las características puntuales que necesitamos conocer.
 Nombre, número de teléfono, dirección, etc. son ejemplos de atributos.
 
+* #### Llave Primaria
+   Todos las entidades no débiles deben tener un atributo que las identifique de forma única (dos entidades distintas no 
+   pueden tener la misma llave primaria. Puede leer más sobre esto en [Restricciones de integridad](https://github.com/SanchezFelipe01/modewiki/wiki/Las-restricciones-de-integridad:-representaci%C3%B3n)), esa es la 
+   función de la llave primaria. Esta se puede diferenciar de los demás atributos dependiendo de la [Notación ](https://github.com/SanchezFelipe01/modewiki/wiki/Definici%C3%B3n-de-modelos-conceptuales:-La-notaci%C3%B3n-de-chen) utilizada.
+
+Para la entidad cuenta vamos a tres atributos:
+   * _usuario (llave primaria):_ Este es el identificador de la cuenta. Dos cuentas no pueden tener el mismo usuario.
+   * _contraseña:_ Cada cuenta de **Spotify** tiene una contraseña para poder acceder a ella.
+   * _tipo:_ Las cuentas pueden ser gratuitas o premium, dependiendo de esto se ofrecen diferentes funciones a los usuarios.
+
 ### Relaciones
 
 Las relaciones expresan como las entidades se asocian o interactúan entre sí o como dependen una de la otra.
 "Una persona tiene un libro" es un ejemplo de relación entre la entidad Persona y la entidad Libro.
+
+Para nuestro ejemplo vamos se define la siguiente relación: **Un Artista publica 0 o varias Canciones.**
+
+La anterior es una relación **De uno a varios**, esto significa que una entidad **Artista** está relacionado con varias entidades de tipo **Canción.**
+
+También podemos encontrar relaciones **De uno a uno** y **De muchos a muchos.**
