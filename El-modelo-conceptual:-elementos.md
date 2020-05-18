@@ -38,11 +38,13 @@ Para la entidad cuenta vamos a tres atributos:
 
 ### Relaciones
 
-Las relaciones expresan como las entidades se asocian o interactúan entre sí o como dependen una de la otra.
+Las relaciones expresan como las entidades se asocian e interactúan entre sí o como depende una de la otra.
 "Una persona tiene un libro" es un ejemplo de relación entre la entidad Persona y la entidad Libro.
 
-Para nuestro ejemplo vamos se define la siguiente relación: **Un Artista publica 0 o varias Canciones.**
+Para nuestro ejemplo vamos a definir la siguiente relación: **Un Artista publica 0 o varias Canciones.**
 
 La anterior es una relación **De uno a varios**, esto significa que una entidad **Artista** está relacionado con varias entidades de tipo **Canción.**
 
 También podemos encontrar relaciones **De uno a uno** y **De muchos a muchos.**
+
+Los anteriores tipos representan la **Cardinalidad** de la relación.
