@@ -4,16 +4,18 @@ Es notación fue propuesta por Peter Chen en el año XXXX con el fin de XXXXXXX 
 
 1. #### Entidades
 
-        Las entidades en esta notación se representan mediante rectángulos con su nombre dentro de ellos. 
+   Las entidades en esta notación se representan mediante rectángulos con su nombre dentro de ellos. 
 
-        Las **entidades débiles** se presentan con dos rectángulos encerrando el nombre de la entidad.
+   
+
+   Las entidades débiles se presentan con dos rectángulos encerrando el nombre de la entidad.
 
 
 2. #### Atributos
 
-        Los atributos se pitan como óvalos que contienen en su interior el nombre.
+   Los atributos se pitan como óvalos que contienen en su interior el nombre.
 
-        Las claves primarias tienen su nombre subrayado.
+   Las claves primarias tienen su nombre subrayado.
 
 3. #### Relaciones
 
