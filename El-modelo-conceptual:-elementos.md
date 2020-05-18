@@ -16,21 +16,17 @@ Una persona, un auto, una oficina, son ejemplos de posibles entidades.
    Existe un tipo particular de entidad, esta no puede identificarse de manera única por sí sola. Necesita de otra entidad 
    para existir e identificarse.
 
-
-Para nuestro ejemplo, usaremos las siguientes entidades, cada una de las cuales almacenará información importante:
-* _Cuenta_ 
-* _Persona_
-* _Playlist_
+Teniendo en cuenta el ejemplo de ilustración, a continuación se menciona algunas de las siguientes entidades participantes, cada una de las cuales almacena información de interés:
+* _Cuenta_
 * _Artista_
 * _Canción (entidad débil)_
-* _Dispositivo (entidad débil)_
 
 ### Atributos
 
-Los atributos guardan la información de la entidad. Son las características que necesitamos conocer.
+Los atributos especifican la información de la entidad. Son las características puntuales que necesitamos conocer.
 Nombre, número de teléfono, dirección, etc. son ejemplos de atributos.
 
 ### Relaciones
 
-Las relaciones expresan como las entidades se asocian entre sí o como dependen una de otra.
+Las relaciones expresan como las entidades se asocian o interactúan entre sí o como dependen una de la otra.
 "Una persona tiene un libro" es un ejemplo de relación entre la entidad Persona y la entidad Libro.
