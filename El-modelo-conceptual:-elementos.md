@@ -1,8 +1,8 @@
 # Elementos en el diseño
 
-Para modelar bases de datos se han definido elementos que permiten manejar la información y así modelar una gran variedad de situaciones reales.
+Para modelar bases de datos se han definido elementos que permiten manejar la información y así modelar una gran variedad de situaciones reales, estos elementos son especificados en el modelo conceptual ([_ver paso 2 del proceso global para el diseño de una base de datos_](https://github.com/SanchezFelipe01/modewiki/wiki/El-Proceso-global-para-el-diseño-de-una-base-de-datos)).
 
-A modo de ilustración, desarrollaremos una aproximación (basada en suposiciones) al sistema de información que usa la plataforma de música online Spotify.
+A modo de ilustración de este modelo, desarrollaremos una aproximación (basada en suposiciones) al sistema de información que usa la plataforma de reproducción de música online **Spotify**.
 
 ***
 
