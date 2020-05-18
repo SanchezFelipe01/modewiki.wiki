@@ -16,11 +16,13 @@ Una persona, un auto, una oficina, son ejemplos de posibles entidades.
    Existe un tipo particular de entidad, esta no puede identificarse de manera única por sí sola. Necesita de otra entidad 
    para existir e identificarse.
 
-Teniendo en cuenta el ejemplo de ilustración, a continuación se menciona algunas de las siguientes entidades participantes, cada una de las cuales almacena información de interés:
+Teniendo en Cuenta el ejemplo de ilustración, a continuación se menciona algunas de las siguientes entidades participantes, cada una de las cuales almacena información de interés:
 * _Cuenta_
 * _Artista_
 * _Canción (entidad débil)_
 
+      **Estándar:**  El nombre de las entidades inicia con letra MAYÚSCULA.     
+          
 ### Atributos
 
 Los atributos especifican la información de la entidad. Son las características puntuales que necesitamos conocer.
