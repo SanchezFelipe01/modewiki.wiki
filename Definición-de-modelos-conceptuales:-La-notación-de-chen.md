@@ -25,15 +25,25 @@ Esta notación fue propuesta por Peter Chen y es una de las más populares en el
 
 3. #### Relaciones
 
-Las relaciones se representan con rombos que unen a las entidades que participan en la relación. Una entidad se puede relacionar con una o más entidades en un relación, así como con ella misma en un tipo de relación llamada **Recursiva.**
+   Las relaciones se representan con rombos que unen a las entidades que participan en la relación. Una entidad se puede 
+   relacionar con una o más entidades en un relación, así como con ella misma en un tipo de relación llamada 
+   **Recursiva.**
 
 
 ![Relacion](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/relacion2.jpg)
 
 4. #### Cardinalidades
 
-Las cardinalidades se representan de la siguiente manera....
+   En el ejemplo anterior se mostró una relación con cardinalidad **de 1 a muchos.**
 
-5. #### Roles
+   Ahora se muestran relaciones **De 1 a 1** y **De muchos a muchos.**
 
-Los roles en la notación de Chen se muestran de la siguiente manera......
+   **Relación de 1 a 1**   
+
+   ![1 to 1](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/1to1.jpg)
+
+   **Relación de muchos a muchos**
+
+   ![n to n](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/nton.jpg)
+
+
