@@ -4,7 +4,7 @@
 
 [El Proceso global para el diseño de una base de datos](https://github.com/SanchezFelipe01/modewiki/wiki/El-Proceso-global-para-el-dise%C3%B1o-de-una-base-de-datos)
 
-[El modelo conceptual: Elementos](https://github.com/SanchezFelipe01/modewiki/wiki/El-modelo-conceptual:-elementos)
+[El modelo conceptual](https://github.com/SanchezFelipe01/modewiki/wiki/El-modelo-conceptual:-elementos)
 
 ## NOTACIONES
 
@@ -16,7 +16,7 @@
 
 ## MODELO RELACIONAL
 
-[El modelo relacional: elementos](https://github.com/SanchezFelipe01/modewiki/wiki/El-modelo-relacional:-elementos)
+[El modelo relacional](https://github.com/SanchezFelipe01/modewiki/wiki/El-modelo-relacional:-elementos)
 
 [Las restricciones de integridad](https://github.com/SanchezFelipe01/modewiki/wiki/Las-restricciones-de-integridad:-representaci%C3%B3n)
 
@@ -26,4 +26,4 @@
 
 [SQL para la definición de la estructura de una base de datos y sus restricciones](https://github.com/SanchezFelipe01/modewiki/wiki/SQL-para-la-definici%C3%B3n-de-la-estructura-de-una-base-de-datos-y-sus-restricciones)
 
-[SQL: Usar una instrucción INSERT para llenar una base de datos](https://github.com/SanchezFelipe01/modewiki/wiki/SQL:-Usar-una-instrucci%C3%B3n-INSERT-para-llenar-una-base-de-datos)
+[SQL: Como usar una instrucción INSERT para llenar una base de datos](https://github.com/SanchezFelipe01/modewiki/wiki/SQL:-Usar-una-instrucci%C3%B3n-INSERT-para-llenar-una-base-de-datos)
