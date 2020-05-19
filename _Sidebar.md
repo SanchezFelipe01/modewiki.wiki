@@ -8,7 +8,7 @@
 
 ## NOTACIONES
 
-[La notación de chen](https://github.com/SanchezFelipe01/modewiki/wiki/Definici%C3%B3n-de-modelos-conceptuales:-La-notaci%C3%B3n-de-chen)
+[La notación de chen](https://github.com/SanchezFelipe01/modewiki/wiki/Definicion-de-modelos-conceptuales:-La-notacion-de-chen)
 
 [La notación Pata de gallina](https://github.com/SanchezFelipe01/modewiki/wiki/Definici%C3%B3n-de-modelos-conceptuales:-La-notaci%C3%B3n-pata-de-gallina)
 
