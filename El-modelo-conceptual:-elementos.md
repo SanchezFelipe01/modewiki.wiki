@@ -4,6 +4,12 @@ Para empezar a modelar bases de datos, en el diseño lógico se han definido _el
 
 A modo de ilustración de este modelo, se desarrollará una aproximación (basada en suposiciones) y a conveniencia, del sistema de información que usa la plataforma de reproducción de música online **Spotify**, y del cual también se extraerá la información pertinente para el desarrollo de un modelo relacional.
 
+### Ejemplo: Sistema de información para la plataforma de streaming SPOTIFY
+
+Spotify es una plataforma que permite a las personas poder reproducir música de manera tanto online como offline (esto dependiendo del plan o tipo de cuenta que tenga el usuario, bien sea PREMIUM o GRATIS). Antes de poder usar una cuenta, cada persona que se registra en Spotify debe tener asociada una información personal como nombre y email (el cual permite enviarle actualizaciones de interés) cada cuenta única asociada a una persona debe tener un usuario y una contraseña, la cual no solo le permite guardar y almacenar contenido en una o varias playlist, sino que también le permite asociarla a uno o más dispositivos en particular. Las playlist se componen de canciones las cuales han sido publicadas previamente por artistas en una fecha determinada. Finalmente, Spotify permite compartir contenido y mantenerse conectado con otras personas, es por eso que una persona puede seguir a una o más personas.
+
+Antes de iniciar con el desarrollo y la construcción formal del modelo, es pertinente presentar sus elementos y sus funciones dentro del mismo.
+
 ***
 
 ### Entidades
@@ -40,16 +46,4 @@ También podemos encontrar relaciones **De uno a uno** y **De muchos a muchos.**
 
 Los anteriores tipos representan la **Cardinalidad** de la relación.
 
-### Ejemplo: Sistema de información para la plataforma de streaming SPOTIFY
-
-Spotify es una plataforma que permite a las personas poder reproducir música de manera tanto online como offline (esto dependiendo del plan o tipo de cuenta que tenga el usuario, bien sea PREMIUM o GRATIS). Antes de poder usar una cuenta, cada persona que se registra en Spotify debe tener asociada una información personal como nombre y email (el cual permite enviarle actualizaciones de interés) cada cuenta única asociada a una persona debe tener un usuario y una contraseña, la cual no solo le permite guardar y almacenar contenido en una o varias playlist, sino que también le permite asociarla a uno o más dispositivos en particular. Las playlist se componen de canciones las cuales han sido publicadas previamente por artistas en una fecha determinada. Finalmente, Spotify permite compartir contenido y mantenerse conectado con otras personas, es por eso que una persona puede seguir a una o más personas.
-
-Teniendo en Cuenta el ejemplo de ilustración, a continuación se menciona algunas de las siguientes entidades participantes, cada una de las cuales almacena información de interés:
-* _Cuenta_
-* _Artista_
-* _Canción (entidad débil)_
-
-Para la entidad cuenta se pueden listar tres atributos puntuales:
-   * _usuario (llave primaria):_ Este es el identificador de la cuenta. Dos cuentas no pueden tener el mismo usuario.
-   * _contraseña:_ Cada cuenta de **Spotify** tiene una contraseña para poder acceder a ella.
-   * _tipo:_ Las cuentas pueden ser gratuitas o premium, dependiendo de esto se ofrecen diferentes funciones a los usuarios.
+## Proceso : como construir un modelo conceptual
