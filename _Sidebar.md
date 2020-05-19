@@ -12,18 +12,18 @@
 
 [La notación Pata de gallina](https://github.com/SanchezFelipe01/modewiki/wiki/Definicion-de-modelos-conceptuales:-La-notacion-pata-de-gallina)
 
-[Diferencias en el uso de las notaciones](https://github.com/SanchezFelipe01/modewiki/wiki/Definici%C3%B3n-de-modelos-conceptuales:-diferencias-en-el-uso-de-las-notaciones)
+[Diferencias en el uso de las notaciones](https://github.com/SanchezFelipe01/modewiki/wiki/Definicion-de-modelos-conceptuales:-diferencias-en-el-uso-de-las-notaciones)
 
 ## MODELO RELACIONAL
 
 [El modelo relacional](https://github.com/SanchezFelipe01/modewiki/wiki/El-modelo-relacional:-elementos)
 
-[Las restricciones de integridad](https://github.com/SanchezFelipe01/modewiki/wiki/Las-restricciones-de-integridad:-representaci%C3%B3n)
+[Las restricciones de integridad](https://github.com/SanchezFelipe01/modewiki/wiki/Las-restricciones-de-integridad:-representacion)
 
 ## SQL
 
-[SQL como lenguaje de definición de datos](https://github.com/SanchezFelipe01/modewiki/wiki/SQL-como-lenguaje-de-definici%C3%B3n-de-datos)
+[SQL como lenguaje de definición de datos](https://github.com/SanchezFelipe01/modewiki/wiki/SQL-como-lenguaje-de-definicion-de-datos)
 
-[SQL para la definición de la estructura de una base de datos y sus restricciones](https://github.com/SanchezFelipe01/modewiki/wiki/SQL-para-la-definici%C3%B3n-de-la-estructura-de-una-base-de-datos-y-sus-restricciones)
+[SQL para la definición de la estructura de una base de datos y sus restricciones](https://github.com/SanchezFelipe01/modewiki/wiki/SQL-para-la-definicion-de-la-estructura-de-una-base-de-datos-y-sus-restricciones)
 
-[SQL: Como usar una instrucción INSERT para llenar una base de datos](https://github.com/SanchezFelipe01/modewiki/wiki/SQL:-Usar-una-instrucci%C3%B3n-INSERT-para-llenar-una-base-de-datos)
+[SQL: Como usar una instrucción INSERT para llenar una base de datos](https://github.com/SanchezFelipe01/modewiki/wiki/SQL:-Usar-una-instruccion-INSERT-para-llenar-una-base-de-datos)
