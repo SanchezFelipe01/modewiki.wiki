@@ -23,7 +23,7 @@ Una persona, un auto, una oficina, son ejemplos de posibles entidades.
    Existe un tipo particular de entidad, esta no puede identificarse de manera única por sí sola. Necesita de otra entidad 
    para existir e identificarse, a esta entidad se le considera como _débil_.
 
-      **Estándar:**  El nombre de las entidades inicia con letra MAYÚSCULA.
+      **Estandar:**  El nombre de las entidades inicia con letra MAYÚSCULA.
           
 ### Atributos
 
@@ -56,7 +56,7 @@ El proceso se compone de los siguientes pasos:
 
 1.**Identificar las entidades**: Identificar aquellos objetos o personas de las cuales se está solicitando guardar información.
 
-      **Recomendación:**  Las entidades se identifican con sustantivos en singular, por lo que una buena forma de empezar 
+      **Recomendación: ** Las entidades se identifican con sustantivos en singular, por lo que una buena forma de empezar 
                           es listando todos aquellos sustantivos. 
       **Recomendación:**  Por cada sustantivo identificar si este representa a un conjunto de objetos o personas cuya 
                           información deba guardarse en la base de datos.
