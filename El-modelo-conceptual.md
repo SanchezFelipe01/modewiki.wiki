@@ -1,6 +1,6 @@
 # Elementos en el diseño
 
-Para empezar a modelar bases de datos, en el diseño lógico se han definido _elementos_ que permiten manipular la información y así poder representar una gran variedad de situaciones reales, estos elementos son especificados para el modelo conceptual ([_ver paso 2 del proceso global para el diseño de una base de datos_
+Para empezar a modelar bases de datos, en el diseño lógico se han definido _elementos_ que permiten manipular la información y así poder representar una gran variedad de situaciones reales, estos elementos son especificados para el modelo conceptual ([_ver paso 2 del proceso global para el diseño de una base de datos_]
 (https://github.com/SanchezFelipe01/modewiki/wiki/El-Proceso-global-para-el-diseño-de-una-base-de-datos)).
 
 ***
@@ -29,12 +29,9 @@ Nombre, número de teléfono, dirección, etc. son ejemplos de atributos.
 ### Relaciones
 
 Las relaciones expresan como las entidades se asocian e interactúan entre sí o como depende una de la otra.
-"Una persona tiene un libro" es un ejemplo de relación entre la entidad Persona y la entidad Libro.
+la **Cardinalidad** de una relación describe la cantidad de datos que una entidad puede tener con otra.
+"Una persona tiene un libro" es un ejemplo de relación entre la entidad Persona y la entidad Libro, está entidad es **uno a uno** lo que significa que cada persona puede tener en su poseción uno y solo un libro, y viceversa.
 
-Para nuestro ejemplo vamos a definir la siguiente relación: **Un Artista publica 0 o varias Canciones.**
+Así mismo existen varias relaciones teniendo en cuenta su cardinalidad, por ejemplo: **Un Artista publica 0 o varias Canciones** es una relación de **uno a varios**, esto significa que un mismo **Artista** puede publicar muchas canciones **Canción.** también podemos encontrar relaciones de **muchos a muchos.**
 
-La anterior es una relación **De uno a varios**, esto significa que una entidad **Artista** está relacionado con varias entidades de tipo **Canción.**
-
-También podemos encontrar relaciones **De uno a uno** y **De muchos a muchos.**
-
-Los anteriores tipos representan la **Cardinalidad** de la relación.
+Finalmente la **Existencia** de una relación....
