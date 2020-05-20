@@ -1,14 +1,7 @@
 # Elementos en el diseño
 
-Para empezar a modelar bases de datos, en el diseño lógico se han definido _elementos_ que permiten manipular la información y así poder representar una gran variedad de situaciones reales, estos elementos son especificados para el modelo conceptual ([_ver paso 2 del proceso global para el diseño de una base de datos_](https://github.com/SanchezFelipe01/modewiki/wiki/El-Proceso-global-para-el-diseño-de-una-base-de-datos)).
-
-A modo de ilustración de este modelo, se desarrollará una aproximación (basada en suposiciones) y a conveniencia, del sistema de información que usa la plataforma de reproducción de música online **Spotify**, y del cual también se extraerá la información pertinente para el desarrollo de un modelo relacional.
-
-### Ejemplo: Sistema de información para la plataforma de streaming SPOTIFY
-
-Spotify es una plataforma que permite a las personas poder reproducir música de manera tanto online como offline (esto dependiendo del plan o tipo de cuenta que tenga el usuario, bien sea PREMIUM o GRATIS). Antes de poder usar una cuenta, cada persona que se registra en Spotify debe tener asociada una información personal como nombre y email (el cual permite enviarle actualizaciones de interés) cada cuenta única asociada a una persona debe tener un usuario y una contraseña, la cual no solo le permite guardar y almacenar contenido en una o varias playlist, sino que también le permite asociarla a uno o más dispositivos en particular. Las playlist se componen de canciones las cuales han sido publicadas previamente por artistas en una fecha determinada. Finalmente, Spotify permite compartir contenido y mantenerse conectado con otras personas, es por eso que una persona puede seguir a una o más personas.
-
-Antes de iniciar con el desarrollo y la construcción formal del modelo, es pertinente presentar sus elementos y sus funciones dentro del mismo.
+Para empezar a modelar bases de datos, en el diseño lógico se han definido _elementos_ que permiten manipular la información y así poder representar una gran variedad de situaciones reales, estos elementos son especificados para el modelo conceptual ([_ver paso 2 del proceso global para el diseño de una base de datos_
+(https://github.com/SanchezFelipe01/modewiki/wiki/El-Proceso-global-para-el-diseño-de-una-base-de-datos)).
 
 ***
 
