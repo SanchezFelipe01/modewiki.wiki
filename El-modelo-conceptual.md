@@ -19,7 +19,7 @@ Una persona, un auto, una oficina, son ejemplos de posibles entidades.
    Existe un tipo particular de entidad, esta no puede identificarse de manera única por sí sola. Necesita de otra entidad 
    para existir e identificarse, a esta entidad se le considera como _débil_.
 
-     Estándar: El nombre de las entidades inicia con letra MAYÚSCULA.
+      Estándar: El nombre de las entidades inicia con letra MAYÚSCULA.
           
 ### Atributos
 
