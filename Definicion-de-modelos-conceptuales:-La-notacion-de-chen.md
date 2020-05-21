@@ -19,15 +19,15 @@ Esta notación fue propuesta por Peter Chen y es una de las más populares en el
 
    ![Entidad-atributo](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/entidad-atributo.jpg)
 
-   Las claves primarias tienen su nombre subrayado.
+   Las llaves o claves primarias son atributos que tienen su nombre subrayado.
 
    ![Entidad-llave](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/entidad-llave.jpg)
 
 3. #### Relaciones
 
    Las relaciones se representan con rombos que unen a las entidades que participan en la relación. Una entidad se puede 
-   relacionar con una o más entidades en un relación, así como con ella misma en un tipo de relación llamada 
-   **Recursiva.**
+   relacionar con una o más entidades en una relación, así como con ella misma lo que se designa como un tipo de relación 
+   llamada **Recursiva.**
 
 
 ![Relacion](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/relacion2.jpg)
