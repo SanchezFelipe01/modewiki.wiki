@@ -32,7 +32,9 @@ El proceso se compone de los siguientes pasos:
 
 >Lista: plataforma, persona, música, plan, tipo, cuenta, persona, información, nombre, correo electrónico, actualización, usuario, contraseña, playlist, dispositivo, id, canción, artista, fecha, nombre, género, duración, contenido.
 
->1er filtro: ~~plataforma~~, persona, ~~música~~, plan, tipo, cuenta, persona, información, nombre, correo electrónico, actualización, usuario, contraseña, playlist, dispositivo, id, canción, artista, fecha, nombre, género, duración, contenido.
+>1er filtro: ~~plataforma~~, persona, ~~música~~, ~~plan~~, ~~tipo~~, cuenta, ~~información~~, ~~nombre~~, ~~correo electrónico~~, ~~actualización~~, ~~usuario~~, ~~contraseña~~, playlist, dispositivo, ~~id~~, canción, artista, ~~fecha~~, ~~nombre~~, ~~género~~, ~~duración~~, ~~contenido~~.
+
+>2do filtro: los sustantivos restantes a excepción de ~~plataforma~~, ~~actualización~~ y ~~contenido~~, representan atributos de otros sustantivos.
 
 2. **Identificar las relaciones**: Identificar las diferentes relaciones entre los sustantivos identificados.
 
@@ -42,9 +44,11 @@ El proceso se compone de los siguientes pasos:
        
        Las relaciones se identifican fácilmente con verbos, por lo que una buena forma es empezar 
        identificando los verbos que mejor describan la forma en la que se relacionan las entidades.
- 
 
-
+>| Syntax | Description |
+| ----------- | ----------- |
+| Header | Title |
+| Paragraph | Text |
 
 
  
