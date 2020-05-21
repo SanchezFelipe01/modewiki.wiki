@@ -47,12 +47,12 @@ El proceso se compone de los siguientes pasos:
 
 | **Entidades** | Persona | Cuenta | Playlist | Dispositivo | Canción | Artista |
 | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | 
-| Persona | | esta asociada a | | asocia una cuenta a un | | | |
+| Persona | sigue | esta asociada a | | asocia una cuenta a un | | | |
 | Cuenta | tiene asociada una | | almacena | esta asociada a un | | | |
-| Playlist ||
-| Dispositivo ||
-| Canción ||
-| Artista ||
+| Playlist | | es almacenada en | | | esta compuesta por/contiene | | |
+| Dispositivo | | esta registrado/asociado a | | | | | |
+| Canción | | | está contenida/guardada en | | | es publicada por |
+| Artista | | | | | publica | | |
 
 
  
