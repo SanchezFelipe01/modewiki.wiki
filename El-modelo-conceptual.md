@@ -1,13 +1,16 @@
 # Elementos en el diseño
 
-Para empezar a modelar bases de datos, en el diseño lógico se han definido _elementos_ que permiten manipular la información y así poder representar una gran variedad de situaciones reales, estos elementos son especificados para el modelo conceptual [_ver paso 2 del proceso global para el diseño de una base de datos_]
-(https://github.com/SanchezFelipe01/modewiki/wiki/El-Proceso-global-para-el-diseño-de-una-base-de-datos).
+Para empezar a diseñar bases de datos se debe definir un modelo que permita definir cómo se organizará y manipulará la información dentro de la misma, esto depende en gran parte de los paradigmas de desarrollo, sin embargo aquí se usará el más popular, el paradigma "relacional". En dicho paradigma es conveniente usar el modelo ER o Entidad Relación como herramienta para el modelado de datos, cuyo objetivo representar la información a través de relaciones significantes entre "conceptos" designados como entidades. 
+
+Para el modelo ER se han definido _elementos_ que permiten manipular la información y así poder representar una gran variedad de situaciones reales, estos elementos han sido especificados para el modelo conceptual y el diseño lógico de una base de datos [_ver paso 2 del proceso global para el diseño de una base de datos_](https://github.com/SanchezFelipe01/modewiki/wiki/El-Proceso-global-para-el-diseño-de-una-base-de-datos)
+
+A continuación se mencionan los elementos característicos de un modelo conceptual y su función a la hora de diseñar.
 
 ***
 
 ### Entidades
 
-Una _entidad_ es una representación de un objeto o un protagonista participantes de la situación a modelar y de la cual se solicita guardar información y además se pueden identificar de manera única. En el contexto de las bases de datos cuando este objeto o protagonista "existe" por si mismo, es decir, no depende de otros para poder guardar su información, es considerado como una entidad _Fuerte_. En general la mayoría de objetos o protagonistas que se presentan en una situación real pueden ser considerados entidades fuertes. 
+Una _entidad_ es una representación de un objeto o un protagonista participantes de la situación a modelar y de la cual se solicita guardar información. En el contexto de las bases de datos cuando este objeto o protagonista "existe" por si mismo, es decir, no depende de otros para poder guardar su información y se puede identificar de manera única, es considerado como una entidad _Fuerte_. En general la mayoría de objetos o protagonistas que se presentan en una situación real pueden ser considerados entidades fuertes. 
 
 Una persona, un auto, una oficina, son ejemplos de posibles entidades.
 
@@ -16,7 +19,7 @@ Una persona, un auto, una oficina, son ejemplos de posibles entidades.
    Existe un tipo particular de entidad, esta no puede identificarse de manera única por sí sola. Necesita de otra entidad 
    para existir e identificarse, a esta entidad se le considera como _débil_.
 
-      Estándar: El nombre de las entidades inicia con letra MAYÚSCULA.
+     Estándar: El nombre de las entidades inicia con letra MAYÚSCULA.
           
 ### Atributos
 
@@ -24,14 +27,17 @@ Los atributos especifican la información de la entidad. Son las característica
 Nombre, número de teléfono, dirección, etc. son ejemplos de atributos.
 
 * #### Llave Primaria
-   Todos las entidades _Fuertes_ no débiles deben tener un atributo que las identifique de forma única (dos entidades distintas no pueden tener la misma llave primaria. se puede ver más sobre esto en [Restricciones de integridad](https://github.com/SanchezFelipe01/modewiki/wiki/Las-restricciones-de-integridad:-representaci%C3%B3n)), esa es la función de la llave primaria. Esta se puede diferenciar de los demás atributos dependiendo de la [Notación ](https://github.com/SanchezFelipe01/modewiki/wiki/Definici%C3%B3n-de-modelos-conceptuales:-La-notaci%C3%B3n-de-chen) utilizada.
+   Todos las entidades _Fuertes_ y no débiles deben tener un atributo que las identifique de forma única (dos entidades distintas no pueden tener la misma llave primaria. se puede ver más sobre esto en [Restricciones de integridad](https://github.com/SanchezFelipe01/modewiki/wiki/Las-restricciones-de-integridad:-representaci%C3%B3n)), esa es la función de la llave primaria. Esta se puede diferenciar de los demás atributos dependiendo de la [Notación ](https://github.com/SanchezFelipe01/modewiki/wiki/Definicion-de-modelos-conceptuales:-diferencias-en-el-uso-de-las-notaciones) utilizada.
 
 ### Relaciones
 
 Las relaciones expresan como las entidades se asocian e interactúan entre sí o como depende una de la otra.
+"Una persona _tiene_ un libro" es un ejemplo de relación entre la entidad Persona y la entidad Libro.
+
 la **Cardinalidad** de una relación describe la cantidad de datos que una entidad puede tener con otra.
-"Una persona tiene un libro" es un ejemplo de relación entre la entidad Persona y la entidad Libro, está entidad es **uno a uno** lo que significa que cada persona puede tener en su poseción uno y solo un libro, y viceversa.
+La relación "Una persona _tiene_ un libro" es una relación con cardinalidad **uno a uno** lo que significa que cada persona puede tener en su posesión uno y solo un libro, y al revés un único libro es asignado o está en posesión de una sola persona. Así mismo existen diferentes tipos de cardinalidad teniendo en cuenta la relación, por ejemplo: **Un Artista _publica_ 0 o varias Canciones** es una relación de **uno a varios**, esto significa que un mismo **Artista** puede no haber publicado aún ninguna **Canción** o puede que solo haya publicado una, dos, o muchas canciones. también existen relaciones de **muchos a muchos.**
 
-Así mismo existen varias relaciones teniendo en cuenta su cardinalidad, por ejemplo: **Un Artista publica 0 o varias Canciones** es una relación de **uno a varios**, esto significa que un mismo **Artista** puede publicar muchas canciones **Canción.** también podemos encontrar relaciones de **muchos a muchos.**
+     Estándar: La cardinalidad de una relación entre entidades siempre se lee de manera singular.
 
-Finalmente la **Existencia** de una relación....
+La **Existencia** de una relación....
+El **Rol** de una relación......
