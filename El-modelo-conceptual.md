@@ -1,7 +1,7 @@
 # Elementos en el diseño
 
-Para empezar a modelar bases de datos, en el diseño lógico se han definido _elementos_ que permiten manipular la información y así poder representar una gran variedad de situaciones reales, estos elementos son especificados para el modelo conceptual ([_ver paso 2 del proceso global para el diseño de una base de datos_]
-(https://github.com/SanchezFelipe01/modewiki/wiki/El-Proceso-global-para-el-diseño-de-una-base-de-datos)).
+Para empezar a modelar bases de datos, en el diseño lógico se han definido _elementos_ que permiten manipular la información y así poder representar una gran variedad de situaciones reales, estos elementos son especificados para el modelo conceptual [_ver paso 2 del proceso global para el diseño de una base de datos_]
+(https://github.com/SanchezFelipe01/modewiki/wiki/El-Proceso-global-para-el-diseño-de-una-base-de-datos).
 
 ***
 
