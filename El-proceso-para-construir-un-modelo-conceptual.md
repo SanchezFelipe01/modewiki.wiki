@@ -45,10 +45,14 @@ El proceso se compone de los siguientes pasos:
        Las relaciones se identifican fácilmente con verbos, por lo que una buena forma es empezar 
        identificando los verbos que mejor describan la forma en la que se relacionan las entidades.
 
-| Syntax | Description | Syntax |
-| ----------- | ----------- | ----------- | 
-| Header | Title | title |
-| Paragraph | Text | title |
+| **Entidades** | Persona | Cuenta | Playlist | Dispositivo | Canción | Artista |
+| ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | 
+| Persona | | esta asociada a | | asocia una cuenta a un | | | |
+| Cuenta | tiene asociada una | | almacena | esta asociada a un | | | |
+| Playlist ||
+| Dispositivo ||
+| Canción ||
+| Artista ||
 
 
  
