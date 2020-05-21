@@ -2,7 +2,7 @@ A modo de ilustración de un modelo conceptual, se desarrollará una aproximaci�
 
 ### Ejemplo: Sistema de información para la plataforma de streaming SPOTIFY
 
-Spotify es una plataforma que permite a las personas poder reproducir música de manera tanto online como offline (esto dependiendo del plan o tipo de cuenta en uso, bien sea PREMIUM o GRATIS). Antes de poder usar una cuenta, cada persona que se registra en Spotify debe tener asociada una información personal como nombre y correo electrónico(el cual permite enviarle actualizaciones de interés) cada cuenta única asociada a una persona debe tener un usuario y una contraseña, la cual no solo permite guardar una o varias playlist, sino que también permite asociarla a uno o más dispositivos en particular (estos dispositivos tienen un nombre único que ayudan a diferenciar específicamente en cuantos de estos se encuentra una cuenta activa). 
+Spotify es una plataforma que permite a las personas poder reproducir música de manera tanto online como offline (esto dependiendo del plan o tipo de cuenta en uso, bien sea PREMIUM o GRATIS). Antes de poder usar una cuenta, cada persona que se registra en Spotify debe tener asociada una información personal como nombre y correo electrónico(el cual permite enviarle actualizaciones de interés) cada cuenta única asociada a una persona debe tener un usuario y una contraseña, la cual no solo permite guardar una o varias playlist, sino que también permite asociarla a uno o más dispositivos en particular (estos dispositivos tienen un tipo que ayudan a diferenciar específicamente en cuantos de estos se encuentra una cuenta activa). 
 
 Las playlist tienen definido un código id que las hace únicas para cada cuenta, además de el nombre que el usuario les ha dado, estas se componen de canciones las cuales han sido publicadas previamente por artistas en una fecha determinada. Por cada artista se tiene registrado su nombre único artístico y por cada canción se tiene registro de su nombre, género y duración. Finalmente, como Spotify permite compartir contenido y mantenerse conectado con otras personas, cada persona registrada es libre de seguir a una o más personas.
 
@@ -42,8 +42,10 @@ El proceso se compone de los siguientes pasos:
 
        Realizar una matriz de identidades con los sustantivos listados previamente.
        
-       Las relaciones se identifican fácilmente con verbos, por lo que una buena forma es empezar 
+       Las relaciones se identifican fácilmente con verbos, por lo que una buena forma es empezar
        identificando los verbos que mejor describan la forma en la que se relacionan las entidades.
+
+       Para las relaciones "recursivas" identificar los roles.
 
 | **Entidades** | Persona | Cuenta | Playlist | Dispositivo | Canción | Artista |
 | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | 
@@ -54,10 +56,41 @@ El proceso se compone de los siguientes pasos:
 | Canción | | | es guardada en | | | es publicada por |
 | Artista | | | | | publica | | |
 
+>Persona (seguidor) sigue a una o varias personas (seguido).
 
- 
+3. **Dibujar la primera versión del modelo**: trazar el modelo ER usando la notación preferida con las entidades y relaciones.
 
+[]()
 
+4. **Identificar y dibujar las llaves primarias**: identificar el atributo que identifica de manera única a la entidad.
 
+> Persona: _correo electrónico_, Cuenta: _usuario_, Playlis: _id, Artista: _nombre_
 
+[]()
 
+5. **Identificar los atributos**: identificar aquellas características que describen a las entidades y aquellos atributos que se generan mediante una relación.
+
+       Recomendaciones:
+
+       Ir a la lista de sustantivos y usar los que fueron señalados como datos.
+
+       Definir los atributos que no son muy precisos.
+
+> Persona: nombre y correo electrónico, Cuenta: usuario, contraseña y tipo, Playlist: id y nombre, Dispositivo: tipo, Canción: nombre, género, duración, Artista: nombre
+> Relación "Publica": fecha de publicación
+
+6. **Dibujar los atributos en el modelo**: dibujar todos los atributos listados previamente en el modelo.
+
+[]()
+
+7. **Trazar las cardinalidad entre relaciones**: trazar las cardinalidad específica para cada relación que conecta las entidades.
+
+[]()
+
+8. **Revisar si se cumplen los requerimientos de información**
+
+       Recomendaciones:
+       
+       Verificar si se pueden generar todos los listados y reportes.
+       
+       Verificar que no haya información extra.
