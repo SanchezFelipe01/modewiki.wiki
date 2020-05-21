@@ -34,9 +34,9 @@ Esta notación fue propuesta por Peter Chen y es una de las más populares en el
 
 4. #### Cardinalidades
 
-   En el ejemplo anterior se mostró una relación con cardinalidad **de 1 a muchos.**
+   La cardinalidad se representa con un numero a cada extremo de la relación.
 
-   Ahora se muestran relaciones **De 1 a 1** y **De muchos a muchos.**
+   A continuación se muestran relaciones **De 1 a 1** y **De muchos a muchos.**
 
    **Relación de 1 a 1**   
 
@@ -46,4 +46,4 @@ Esta notación fue propuesta por Peter Chen y es una de las más populares en el
 
    ![n to n](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/nton.jpg)
 
-
+   De forma análoga se representas las relaciones de **1 a muchos**
