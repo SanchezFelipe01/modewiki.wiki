@@ -60,13 +60,17 @@ El proceso se compone de los siguientes pasos:
 
 3. **Dibujar la primera versión del modelo**: trazar el modelo ER usando la notación preferida con las entidades y relaciones.
 
+
 ![sketch1](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/sketch1.jpg)
+
 
 4. **Identificar y dibujar las llaves primarias**: identificar el atributo que identifica de manera única a la entidad.
 
-> Persona: _correo electrónico_, Cuenta: _usuario_, Playlis: _id, Artista: _nombre_
+> Persona: _correo electrónico_, Cuenta: _usuario_, Playlist: _id_, Artista: _nombre_
+
 
 ![sketch2](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/sketch2.jpg)
+
 
 5. **Identificar los atributos**: identificar aquellas características que describen a las entidades y aquellos atributos que se generan mediante una relación.
 
@@ -81,11 +85,15 @@ El proceso se compone de los siguientes pasos:
 
 6. **Dibujar los atributos en el modelo**: dibujar todos los atributos listados previamente en el modelo.
 
+
 ![sketch3](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/sketch3.jpg)
+
 
 7. **Trazar las cardinalidad entre relaciones**: trazar las cardinalidad específica para cada relación que conecta las entidades.
 
+
 ![modeloER](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/modeloER.jpg)
+
 
 8. **Revisar si se cumplen los requerimientos de información**
 
