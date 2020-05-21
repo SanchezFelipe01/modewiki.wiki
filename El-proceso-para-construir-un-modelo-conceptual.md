@@ -45,7 +45,7 @@ El proceso se compone de los siguientes pasos:
        Las relaciones se identifican fácilmente con verbos, por lo que una buena forma es empezar 
        identificando los verbos que mejor describan la forma en la que se relacionan las entidades.
 
->| Syntax | Description |
+| Syntax | Description |
 | ----------- | ----------- |
 | Header | Title |
 | Paragraph | Text |
