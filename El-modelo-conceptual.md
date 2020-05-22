@@ -19,12 +19,18 @@ Una persona, un auto, una oficina, son ejemplos de posibles entidades.
    Existe un tipo particular de entidad, esta no puede identificarse de manera única por sí sola. Necesita de otra entidad 
    para existir e identificarse, a esta entidad se le considera como _débil_.
 
-      Estándar: El nombre de las entidades inicia con letra MAYÚSCULA.
+      Estándar: El nombre de las entidades inicia con letra MAYÚSCULA y siempre debe estar en singular.
           
 ### Atributos
 
 Los atributos especifican la información de la entidad. Son las características puntuales que se necesitan conocer de ella.
 Nombre, número de teléfono, dirección, etc. son ejemplos de atributos.
+
+      Estándar: 
+
+      El nombre de un atributo debe denotar claramente la información que debe guardar el mismo para evitar que este sea 
+      ambigüo, por ejemplo si se desea guardar las fechas de realización y publicación de un libro, lo más adecuado sería 
+      nombrar dos atributos como "fecha_realización" y "fecha_publicación", no como "fecha1" y "fecha2".
 
 * #### Llave Primaria
    Todos las entidades _Fuertes_ y no débiles deben tener un atributo que las identifique de forma única (dos entidades distintas no pueden tener la misma llave primaria. se puede ver más sobre esto en [Restricciones de integridad](https://github.com/SanchezFelipe01/modewiki/wiki/Las-restricciones-de-integridad:-representaci%C3%B3n)), esa es la función de la llave primaria. Esta se puede diferenciar de los demás atributos dependiendo de la [Notación ](https://github.com/SanchezFelipe01/modewiki/wiki/Definicion-de-modelos-conceptuales:-diferencias-en-el-uso-de-las-notaciones) utilizada.
