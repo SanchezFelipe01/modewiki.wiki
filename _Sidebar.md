@@ -22,6 +22,8 @@
 
 [Las restricciones de integridad](https://github.com/SanchezFelipe01/modewiki/wiki/Las-restricciones-de-integridad:-representacion)
 
+[Transformar un modelo conceptual en tablas](https://github.com/SanchezFelipe01/modewiki/wiki/Como-transformar-los-elementos-de-un-modelo-conceptual-en-relaciones-ó-tablas)
+
 ## SQL
 
 [SQL como lenguaje de definición de datos](https://github.com/SanchezFelipe01/modewiki/wiki/SQL-como-lenguaje-de-definicion-de-datos)
