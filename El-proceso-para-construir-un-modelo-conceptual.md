@@ -47,6 +47,8 @@ El proceso se compone de los siguientes pasos:
 
        Para las relaciones "recursivas" identificar los roles.
 
+       Definir al menos una participación obligatoria y una opcional por cada relación.
+
 | **Entidades** | Persona | Cuenta | Playlist | Dispositivo | Canción | Artista |
 | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | 
 | Persona | sigue | esta asociada | | vincula una cuenta a | | | |
