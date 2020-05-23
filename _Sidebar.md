@@ -18,7 +18,7 @@
 
 ## MODELO RELACIONAL
 
-[El modelo relacional](https://github.com/SanchezFelipe01/modewiki/wiki/El-modelo-relacional:-elementos)
+[El modelo relacional](https://github.com/SanchezFelipe01/modewiki/wiki/El-modelo-relacional)
 
 [Las restricciones de integridad](https://github.com/SanchezFelipe01/modewiki/wiki/Las-restricciones-de-integridad:-representacion)
 
