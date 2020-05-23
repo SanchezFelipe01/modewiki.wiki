@@ -12,10 +12,6 @@ Esta notación fue propuesta por Peter Chen y es una de las más populares en el
 
    ![Entidad débil](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/entidad_debil.jpg)
 
-       Estándar:
-
-       Recuerda que los nombres de las relaciones empiezan con letra mayúscula y siempre deben estar en singular.
-
 2. #### Atributos
 
    Los atributos se pitan como elipses que contienen en su interior el nombre y están unidos a su entidad mediante una 
@@ -27,15 +23,12 @@ Esta notación fue propuesta por Peter Chen y es una de las más populares en el
 
    ![Entidad-llave](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/entidad-llave.jpg)
 
-       Estándar:
-
-       Los atributos se escriben en minúscula y deben ser concisos y claros.
-
 3. #### Relaciones
 
    Las relaciones se representan con rombos que unen a las entidades que participan en la relación. Una entidad se puede 
    relacionar con otra en un __relación binaria__ , con varias en una __relación n-aria__ y con ella misma en un tipo de 
-   relación llamada __relación recursiva.__
+   relación llamada __relación recursiva.__(la participación de una entidad se representa con un circulo solo para aquellas 
+   que son opcionales)
 
    * Relación binaria:
 
@@ -48,8 +41,6 @@ Esta notación fue propuesta por Peter Chen y es una de las más populares en el
    * Relación recursiva:
 
      ![Relación recursiva](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/relacion_recursiva.jpg)
-
-
 
 4. #### Cardinalidades
 
