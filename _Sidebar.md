@@ -22,7 +22,7 @@
 
 [Las restricciones de integridad](https://github.com/SanchezFelipe01/modewiki/wiki/Las-restricciones-de-integridad)
 
-## Listados
+## LISTADOS
 
 [Estándares de nombrado](https://github.com/SanchezFelipe01/modewiki/wiki/Listado:-estándares-de-nombrado)
 
