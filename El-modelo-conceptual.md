@@ -1,6 +1,6 @@
 # Elementos en el diseño
 
-Para empezar a diseñar bases de datos se debe definir un modelo que permita definir cómo se organizará y manipulará la información dentro de la misma, esto depende en gran parte de los paradigmas de desarrollo, sin embargo aquí se usará el más popular, el paradigma "relacional". En dicho paradigma es conveniente usar el modelo ER o Entidad Relación como herramienta para el modelado de datos, cuyo objetivo representar la información a través de relaciones significantes entre "conceptos" designados como entidades. 
+Para empezar a diseñar bases de datos se debe definir un modelo que permita definir cómo se organizará y manipulará la información dentro de la misma, esto depende en gran parte de los paradigmas de desarrollo, sin embargo aquí se usará el más popular, el paradigma "relacional". En dicho paradigma es conveniente usar el modelo ER o Entidad Relación como lenguaje para el modelado de datos, cuyo objetivo representar la información a través de relaciones significantes entre "conceptos" designados como entidades. 
 
 Para el modelo ER se han definido _elementos_ que permiten manipular la información y así poder representar una gran variedad de situaciones reales, estos elementos han sido especificados para el modelo conceptual y el diseño lógico de una base de datos [_ver paso 2 del proceso global para el diseño de una base de datos_](https://github.com/SanchezFelipe01/modewiki/wiki/El-Proceso-global-para-el-diseño-de-una-base-de-datos)
 
