@@ -20,7 +20,7 @@
 
 [El modelo relacional](https://github.com/SanchezFelipe01/modewiki/wiki/El-modelo-relacional)
 
-[Las restricciones de integridad](https://github.com/SanchezFelipe01/modewiki/wiki/Las-restricciones-de-integridad:-representacion)
+[Las restricciones de integridad](https://github.com/SanchezFelipe01/modewiki/wiki/Las-restricciones-de-integridad)
 
 [Transformar un modelo conceptual en tablas](https://github.com/SanchezFelipe01/modewiki/wiki/Como-transformar-los-elementos-de-un-modelo-conceptual-en-relaciones-ó-tablas)
 
