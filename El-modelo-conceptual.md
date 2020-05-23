@@ -45,5 +45,9 @@ La relación "Una persona _tiene_ un libro" es una relación con cardinalidad **
 
      Estándar: La cardinalidad de una relación entre entidades siempre se lee de manera singular.
 
-La **Existencia** de una relación....
-El **Rol** de una relación......
+La **Participación" de una relación especifica la existencia de cada entidad que se encuentra conectada con otra(s) por una relación, está existencia puede ser o bien "_obligatoria_" lo que indicaría que la entidad relacionada siempre deberá existir, o bien "_opcional" lo que indicaría que la entidad relacionada puede o no existir.
+
+     Recomendación: En una relación siempre debe existir como mínimo una entidad con un rol obligatorio y otra con un rol 
+     opcional para poder evitar la dependencia de cada una con la otra. 
+
+El **Rol** de una relación permite definir el papel específico que desempeña una entidad al relacionarse con otra(s). El rol de una entidad por lo general es más útil cuando se trabaja con relaciones _recursivas_ (que se dan cuando una entidad se relaciona con ella misma) con el fin de poder hacer una distinción clara al interpretar la relación. Por ejemplo si una persona sigue a otra persona es mucho más sencillo distinguir mediante el uso de roles quien es el "seguidor" y quien el "seguido".
