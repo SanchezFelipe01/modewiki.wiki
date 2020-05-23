@@ -2,7 +2,8 @@ Cuando se diseña una base de datos se busca guardar información de manera que 
 
 En términos generales las restricciones de integridad son:
 
-1. Uso de la representación "null": permite explicar que un atributo es "desconocido" o simplemente no es aplicable para una tupla. Con esto se resuelven los problemas para ocupar aquellos campos que no han sido llenados por los usuarios.
+1. Uso de la representación "null"
+: permite explicar que un atributo es "desconocido" o simplemente no es aplicable para una tupla. Con esto se resuelven los problemas para ocupar aquellos campos que no han sido llenados por los usuarios.
 
    * los nulls no están permitidos para cualquier llave en una tabla derivada de una relación de muchos a muchos, debido a 
    que solo las filas completas son significativas en la tabla.
