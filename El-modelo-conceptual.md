@@ -33,7 +33,7 @@ Nombre, número de teléfono, dirección, etc. son ejemplos de atributos.
       nombrar dos atributos como "fecha_realización" y "fecha_publicación", no como "fecha1" y "fecha2".
 
 * #### Llave Primaria
-   Todos las entidades _Fuertes_ y no débiles deben tener un atributo que las identifique de forma única (dos entidades distintas no pueden tener la misma llave primaria. se puede ver más sobre esto en [Restricciones de integridad](https://github.com/SanchezFelipe01/modewiki/wiki/Las-restricciones-de-integridad:-representaci%C3%B3n)), esa es la función de la llave primaria. Esta se puede diferenciar de los demás atributos dependiendo de la [Notación ](https://github.com/SanchezFelipe01/modewiki/wiki/Definicion-de-modelos-conceptuales:-diferencias-en-el-uso-de-las-notaciones) utilizada.
+   Todos las entidades _Fuertes_ deben tener un atributo que las identifique de forma única (dos entidades distintas no pueden tener la misma llave primaria. se puede ver más sobre esto en [Restricciones de integridad](https://github.com/SanchezFelipe01/modewiki/wiki/Las-restricciones-de-integridad:-representaci%C3%B3n)), esa es la función de la llave primaria. Esta se puede diferenciar de los demás atributos dependiendo de la [Notación ](https://github.com/SanchezFelipe01/modewiki/wiki/Definicion-de-modelos-conceptuales:-diferencias-en-el-uso-de-las-notaciones) utilizada.
 
 ### Relaciones
 
@@ -43,9 +43,14 @@ Las relaciones expresan como las entidades se asocian e interactúan entre sí o
 la **Cardinalidad** de una relación describe la cantidad de datos que una entidad puede tener con otra.
 La relación "Una persona _tiene_ un libro" es una relación con cardinalidad **uno a uno** lo que significa que cada persona puede tener en su posesión uno y solo un libro, y al revés un único libro es asignado o está en posesión de una sola persona. Así mismo existen diferentes tipos de cardinalidad teniendo en cuenta la relación, por ejemplo: **Un Artista _publica_ 0 o varias Canciones** es una relación de **uno a varios**, esto significa que un mismo **Artista** puede no haber publicado aún ninguna **Canción** o puede que solo haya publicado una, dos, o muchas canciones. también existen relaciones de **muchos a muchos.**
 
-     Estándar: La cardinalidad de una relación entre entidades siempre se lee de manera singular.
+     Estándar: 
 
-La **Participación" de una relación especifica la existencia de cada entidad que se encuentra conectada con otra(s) por una relación, está existencia puede ser o bien "_obligatoria_" lo que indicaría que la entidad relacionada siempre deberá existir, o bien "_opcional" lo que indicaría que la entidad relacionada puede o no existir.
+     En la cardinalidad de una relación el inicio de esta siempre se debe leer en singular. Por ejemplo, la relación "Una 
+     persona tiene varios libros" es una relación "De 1 a muchos", sin embargo a leerla al revés se puede caer en el 
+     error común de enunciarla como "muchos libros pertenecen a una persona." Esto es incorrecto, se debe leer de la 
+     siguiente manera "Un libro pertenece a una persona" aun si la relación es "De 1 a muchos".
+ 
+La **Participación** de una relación especifica la existencia de cada entidad que se encuentra conectada con otra(s) por una relación, está existencia puede ser o bien "_obligatoria_" lo que indicaría que la entidad relacionada siempre deberá existir, o bien "_opcional" lo que indicaría que la entidad relacionada puede o no existir.
 
      Recomendación: En una relación siempre debe existir como mínimo una entidad con un rol obligatorio y otra con un rol 
      opcional para poder evitar la dependencia de cada una con la otra. 
