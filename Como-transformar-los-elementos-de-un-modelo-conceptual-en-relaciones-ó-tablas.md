@@ -1,4 +1,4 @@
-Una vez ha sido construido el modelo conceptual se tienen los elementos necesarios para empezar con la transformación del mismo hacia las tablas SQL. Dicha transformación puede ser descrita por los tres tipos de tablas que esta produce (la ilustración de cada situación se hará basada en el modelo conceptual construido previamente usando SQL y teniendo solo en cuenta las relaciones de manera separada, no global):
+Una vez ha sido construido el modelo conceptual se tienen los elementos necesarios para empezar con la transformación del mismo hacia las tablas SQL. Dicha transformación puede ser descrita por los tres tipos de tablas que esta produce (la ilustración de cada situación se hará basada en el modelo conceptual construido previamente usando SQL con la ayuda de la herramienta datamodeler de Oracle y teniendo solo en cuenta las relaciones de manera separada, no global):
 
 ![Modelo ER](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/modeloER.jpg)
 
