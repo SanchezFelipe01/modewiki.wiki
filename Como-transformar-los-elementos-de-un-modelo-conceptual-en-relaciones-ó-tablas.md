@@ -22,7 +22,7 @@ Una vez ha sido construido el modelo conceptual se tienen los elementos necesari
 **tabla playlist**
 
 | id | nombre | usuario |
-| ----------- | ----------- |
+| ----------- | ----------- | ----------- |
 | P001 | Kpop essentials | backtojuan |
 | P027 | pop favorites | sanchezfelipe |
 
