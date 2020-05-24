@@ -12,6 +12,11 @@ Una vez ha sido construido el modelo conceptual se tienen los elementos necesari
 
 ![binaryrelationship](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/BinaryRelationship.JPG)
 
+| cuenta |
+| ----------- | ----------- |
+| Header | Title |
+| Paragraph | Text |
+
 ### Relación binaria recursiva
 
 ![recursivebinaryrelationship](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/RecursiveBinaryRelationship.JPG)
