@@ -82,7 +82,7 @@ Es importante aclara que la anterior instrucción solo funcionará correctamente
 
 Para evitar esto, podemos modificar un poco la instrucción INSERT. Crearemos una entidad __Prueba__ para dar el ejemplo:
 
-       CREATE TABLE Prubea(
+       CREATE TABLE Prueba(
          campo1 VARCHAR(30 CHAR) NOT NULL,
          campo2 VARCHAR(30 CHAR),
          campo3 VARCHAR(30 CHAR),
@@ -139,6 +139,8 @@ La tabla se vería así:
 
 Bajo esta instrucción, SQL nos devuelve todos los registros de la tabla _PlayList:_
 
+| id | nombre | 
+| ----------- | ----------- | 
 | P001 | Música Pop | 
 | P002 | Rock |
 | P003 | Clasicos |
@@ -151,6 +153,8 @@ Empleemos la palabra clave __WHERE__:
 
 Ahora usamos un filtro, SQL nos retorna el registro con _id = 'P001'
 
+| id | nombre | 
+| ----------- | ----------- | 
 | P001 | Música Pop |
 
 
@@ -160,11 +164,51 @@ Podemos filtrar por varias condiciones mediante la palabra clave __AND__:
 
 Obtenemos:
 
+| id | nombre | 
+| ----------- | ----------- | 
 | P002 | Rock |
 
 (En este caso usar varios filtros no es muy útil debido a que la entidad solo tiene dos atributos)
 
+Por último, __SELECT__ también retorna los campos que le solicitemos:
+
+       SELECT nombre FROM PlayList;
+
+| nombre | 
+| ----------- | 
+| Música Pop | 
+| Rock |
+| Clasicos |
+| Mix |
+
 ### Actualizar información de una Tabla
 
-### Eliminar Tablas
+Para actualizar un atributo de un registro usaremos las palabras clave __UPDATE, SET__ y __WHERE.__ Supongamos que deseamos cambiar el nombre de la PlayList 'Música Pop' a simplemente 'Pop', se hace así:
+
+       UPDATE PlayList SET nombre = 'Pop' WHERE id = 'P001';
+
+Se muestra la tabla después de ejecutada la instrucción:
+
+| id | nombre |                                              
+| ----------- | ----------- |                                 
+| P001 | Pop |                                         
+| P002 | Rock |
+| P003 | Clasicos |
+| P004 | Mix |
+
+
+### Eliminar Registros en Tablas
+
+La palabra clave __DELETE__ es la encargada de borrar registros de un tabla especifica.
+
+       DELETE FROM PlayList WHERE id = 'P002';
+
+El resultado es:
+
+
+| id | nombre |                                              
+| ----------- | ----------- |                                 
+| P001 | Pop |                                         
+| P003 | Clasicos |
+| P004 | Mix |
 
