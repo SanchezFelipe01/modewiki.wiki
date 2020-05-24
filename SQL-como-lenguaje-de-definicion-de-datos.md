@@ -18,7 +18,13 @@ __SQL__ es un lenguaje que presenta facilidades como:
 
    * __Optimización:__ __SQL__ posee un sistema de indexado que agiliza el proceso de consulta de información. Aunque este indexado puede volver lentos otros procesos como la actualización, los motores de bases de datos definen si usar o no el acceso por medio de indices.
 
-   * __Tipos de valores:__ 
+   * __Tipos de valores:__ A la hora de definir los atributos a parte de su nombre se debe especificar el tipo de dato. __SQL__ soporta una gran variedad de tipos de datos, los más comunes son:
+
+      * _CHAR:_ Cadena de caracteres (letras, números, signos, etc) de longitud fija.
+      * _VARCHAR:_ Cadena de caracteres (letras, números, signos, etc) de longitud variable.
+      * _INTEGER:_ Tipo de dato para representar números enteros.
+      * _NUMERIC:_ Se usa para representar números dada un tamaño máximo y cantidad de decimales.
+      * _DATETIME:_ Tipo de dato que almacena fechas. 
 
 
 # Working on...
