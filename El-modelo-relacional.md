@@ -21,6 +21,8 @@ antes de iniciar con la presentación de los elementos que componen este modelo,
 5. **Grado**: El grado de una relación es igual al número de atributos que esta contiene.
 6. **Cardinalidad**: La cardinalidad de una relación es igual al número de tuplas que esta contiene.
 
+El contenido de una tupla es tomado directamente de la definición de su dominio.
+
 ## Propiedades de una relación
 
 * Cada relación en una base de datos tiene un nombre único.
