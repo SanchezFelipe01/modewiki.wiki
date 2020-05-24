@@ -87,7 +87,7 @@ Esta notación fue propuesta por Peter Chen y es una de las más populares en el
 
    La persona con el rol de __seguidor__ sigue a la persona con el rol __seguido.__ 
 
-     Recomendación:
-     A la hora de crear una base de datos no es buena idea tener relaciones en donde ambas entidades sean mandatorias 
-     debido a que esto imposibilitaría la creación de instancias de ambas entidades.
+       Recomendación:
+       A la hora de crear una base de datos no es buena idea tener relaciones en donde ambas entidades sean mandatorias 
+       debido a que esto imposibilitaría la creación de instancias de ambas entidades.
    
