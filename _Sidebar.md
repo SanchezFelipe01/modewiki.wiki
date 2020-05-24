@@ -12,8 +12,6 @@
 
 [La notación Pata de gallina](https://github.com/SanchezFelipe01/modewiki/wiki/Definicion-de-modelos-conceptuales:-La-notacion-pata-de-gallina)
 
-[Diferencias en el uso de las notaciones](https://github.com/SanchezFelipe01/modewiki/wiki/Definicion-de-modelos-conceptuales:-diferencias-en-el-uso-de-las-notaciones)
-
 [Construir un modelo conceptual usando el modelo ER y una notación](https://github.com/SanchezFelipe01/modewiki/wiki/El-proceso-para-construir-un-modelo-conceptual)
 
 ## MODELO RELACIONAL
