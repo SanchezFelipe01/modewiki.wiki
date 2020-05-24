@@ -69,4 +69,7 @@ Esta notación fue propuesta por Peter Chen y es una de las más populares en el
 
      ![n to n](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/nton.jpg)
 
+5. #### Participación
+
+   
    
