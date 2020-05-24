@@ -1,23 +1,45 @@
-## Sobre la notación Pata de Gallina
+## La notación Pata de Gallina
 
-La notación pata de gallina es ampliamente conocida y es usada principalmente en productos Oracle......
+La notación pata de gallina es ampliamente conocida y es usada principalmente en productos Oracle. Su nombre se debe a la forma como denota la cardinalidad en sus relaciones.
 
-### Entidades
+1. ### Entidades
 
-Las entidades en esta notación se representan mediante rectángulos.....
+   Al igual que la notación de Chen, las entidades se representan mediante rectángulos, con la diferencia de que el nombre 
+   de la entidad va centrado en la parte superior de la figura. 
 
-### Atributos
+     ![Entidad](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/CF_entidad.jpg)
+   
+   Las entidades débiles se diferencian mediante la existencia de la **clave primaria** como veremos a continuación.
 
-Los atributos se pitan como óvalos .......
+2. ### Atributos
 
-### Relaciones
+   Los atributos en esta notación se ubican en el interior de su entidad en forma de lista, uno bajo el otro. La llave 
+   primaria de la entidad tiene un asterisco ('*') antes de su nombre. La ausencia de esta llave indica que la entidad es 
+   una **Entidad débil.**
 
-Las relaciones se pueden dar entre una entidad consigo misma, dos o más entidades.....
+     ![Entidad-atributos](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/CF_entidad-atributos.jpg)
 
-### Cardinalidades
+   La presencia del atributo __*usuario__ significa que la entidad es _fuerte_ debido a que hay una _llave primaria._
 
-Las cardinalidades se representan de la siguiente manera....
+***
+Debido a la estructura propia de la notación se integrarán los temas de __Relaciones, Cardinalidad y Participación__ en el siguiente apartado
 
-### Roles
+3. ### Relaciones, Cardinalidad y Participación
 
-Los roles en la notación Pata de Gallina se muestran de la siguiente manera......
+   Las relaciones en la notación de Pata de Gallina se indica con una línea que une las dos relaciones participantes. Esta 
+   notación no permite relaciones n-arias ni que las relaciones posean atributos. Si se llega presentar alguno de los dos 
+   casos, dicha relación se debe convertir en una entidad.
+
+     ![Relacion](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/CF_relacion.jpg)
+
+   Esta relación es una de __1 mandatoria a muchos opcional__, donde la cuenta es la entidad mandatoria.
+
+   En la notación Pata de Gallina el __círculo blanco__ denota que la entidad es __opcional__, la __línea perpendicular__ 
+   a la línea de la relación significa que es __mandatoria.__ Por otro lado, si la línea incide sobre la relación divida 
+   en tres líneas pequeñas quiere decir que esa entidad tiene una cardinalidad de __muchos;__ en caso contrario la 
+   cardinalidad es 1.
+
+   A continuación se muestran las posibles combinaciones de cardinalidad y participación para la notación de Pata de 
+   Gallina:
+
+     ![Combinaciones](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/CF_combinaciones.jpg)
