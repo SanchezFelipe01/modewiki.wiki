@@ -18,7 +18,7 @@ __SQL__ es un lenguaje que presenta facilidades como:
 
    * __Optimización:__ __SQL__ posee un sistema de indexado que agiliza el proceso de consulta de información. Aunque este indexado puede volver lentos otros procesos como la actualización, los motores de bases de datos definen si usar o no el acceso por medio de indices.
 
-   * __Tipos de valores:__
+   * __Tipos de valores:__ 
 
 
 # Working on...
