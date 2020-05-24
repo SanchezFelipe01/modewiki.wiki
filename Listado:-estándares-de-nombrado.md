@@ -34,7 +34,7 @@ La comunidad internacional adopta por un conjunto de características que recomi
 
 ### Tablas
 
-* El nombre las tablas debe estar en MAYÚSCULA o en CamelCase y en plural.
+* El nombre las tablas debe estar en MAYÚSCULA o en CamelCase y en singular.
 * El nombre de las tablas deben ser descriptivos, no importa que tan largos sean siempre y cuando sean soportados por la base de datos.
 * Si la tabla tiene más de 2 palabras estas se deben poner juntas o con un guión bajo (underscore "_"), nunca se debe de usar espacios, ej ‘APELLIDO_PATERNO’.
 * En el caso de tablas que se relacionan específicamente con otra tabla (ej. tablas tipo, nomencladores, entidades débiles), esta relación debe quedar expresada en el nombre. Ejemplos: domiciliosPersonas, categoriasMunicipios.
