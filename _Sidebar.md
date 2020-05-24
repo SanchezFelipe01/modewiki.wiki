@@ -8,9 +8,9 @@
 
 ## NOTACIONES
 
-[La notación de chen](https://github.com/SanchezFelipe01/modewiki/wiki/Definicion-de-modelos-conceptuales:-La-notacion-de-chen)
+[La notación de chen](https://github.com/SanchezFelipe01/modewiki/wiki/La-notacion-de-chen)
 
-[La notación Pata de gallina](https://github.com/SanchezFelipe01/modewiki/wiki/Definicion-de-modelos-conceptuales:-La-notacion-pata-de-gallina)
+[La notación Pata de gallina](https://github.com/SanchezFelipe01/modewiki/wiki/La-notacion-pata-de-gallina)
 
 [Construir un modelo conceptual usando el modelo ER y una notación](https://github.com/SanchezFelipe01/modewiki/wiki/El-proceso-para-construir-un-modelo-conceptual)
 
