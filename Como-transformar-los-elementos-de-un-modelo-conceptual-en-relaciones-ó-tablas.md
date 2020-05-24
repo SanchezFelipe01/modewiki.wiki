@@ -12,21 +12,86 @@ Una vez ha sido construido el modelo conceptual se tienen los elementos necesari
 
 ![binaryrelationship](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/BinaryRelationship.JPG)
 
+**tabla cuenta**
+
 | usuario | contraseña | tipo | id |
 | ----------- | ----------- | ----------- | ----------- |
 | backtojuan | juanjose2002 | GRATIS | P001 |
 | sanchezfelipe | felipe2001 | PREMIUM | P027 |
 
-### Relación binaria recursiva
+**tabla playlist**
 
-![recursivebinaryrelationship](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/RecursiveBinaryRelationship.JPG)
+| id | nombre |
+| ----------- | ----------- |
+| P001 | Kpop essentials |
+| P027 | pop favorites |
 
 ### Relación n-aria (ternaria)
 
 ![n-aryrelationship](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/N-aryTernaryRelationship.JPG)
 
+**tabla persona**
+
+| email | nombre |
+| ----------- | ----------- |
+| juanjose@hotmail.com | Juan José Valencia |
+| felipe@outlook.com | Luis Felipe Sanchez |
+
+**tabla dispositivo**
+
+| tipo |
+| ----------- | 
+| ESTEREO |
+| MOVIL | 
+
+**tabla cuenta**
+
+| usuario | contraseña | tipo | id |
+| ----------- | ----------- | ----------- | ----------- |
+| backtojuan | juanjose2002 | GRATIS | P001 |
+| sanchezfelipe | felipe2001 | PREMIUM | P027 |
+
+**tabla vinculacion**
+
+| email | usuario | tipo |
+| ----------- | ----------- | ----------- | 
+| juanjose@hotmail.com | backtojuan | ESTEREO | 
+| felipe@outlook.com | sanchezfelipe | MOVIL |
+
+### Relación binaria recursiva
+
+![recursivebinaryrelationship](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/RecursiveBinaryRelationship.JPG)
+
+**tabla persona**
+
+| email | nombre | email_seguido |
+| ----------- | ----------- | ----------- | 
+| juanjose@hotmail.com | Juan José Valencia | felipe@outlook.com | 
+| felipe@outlook.com | Luis Felipe Sanchez | juanjose@hotmail.com |
+
 ### Relacion binaria con cardinalidad "muchos a muchos" (M:N) 
 
 ![manytomanyrelationship](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/ManyToManyRelationship.JPG)
+
+**tabla playlist**
+
+| id | nombre |
+| ----------- | ----------- |
+| P001 | Kpop essentials |
+| P027 | pop favorites |
+
+**tabla cancion**
+
+| nombre | genero | duracion |
+| ----------- | ----------- | ----------- | 
+| FANCY | k-pop | 300 | 
+| No Tears Left To Cry | pop | 250 |
+
+**tabla playlistcancion**
+
+| id | nombre |
+| ----------- | ----------- |
+| P001 | FANCY |
+| P027 | No Tears Left To Cry |
 
 Puede consultar más acerca de cada patrón exacto de transformación para todas las posibilidades [aquí](https://drive.google.com/open?id=1JtdDRpGrvcCESjbtGSnQFjiMzk4k5nPZ)
