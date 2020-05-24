@@ -1,6 +1,6 @@
 # Propósito de los Estándares de Nombrado
 
-La comunidad internacional adopta por un conjunto de características que recomiendan a la hora de nombrar los distintos elementos del modelo conceptual y el modelo relacional, aquí se listan de manera completa para una fácil consulta.
+La comunidad internacional adopta un conjunto de características que recomiendan a la hora de nombrar los distintos elementos del modelo conceptual y el modelo relacional, aquí se listan de manera completa para una fácil consulta.
 
 ***
 
