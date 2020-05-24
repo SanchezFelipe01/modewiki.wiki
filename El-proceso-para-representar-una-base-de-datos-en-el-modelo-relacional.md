@@ -8,18 +8,18 @@ Un esquema relacional lista todas las relaciones en una base de datos.
 
 DB={Persona, Dispositivo, Cuenta, Playlist, Canción, Artista}
 
-Persona={**email**, nombre, **email_seguido**}
+Persona={**email**, nombre_persona, **email_seguido**}
 
 Dispositivo={tipo_dispositivo}
 
-Cuenta={**usuario**, contraseña, tipo_cuenta}
+Cuenta={**usuario**, contraseña, tipo_cuenta, **id_playlist**}
 
-Vinculación={**email**,**tipo**,**usuario**}
+Vinculación={**email**,**tipo_dispositivo**,**usuario**}
 
-Playlist={**id_playlist**,nombre_canción}
+Playlist={**id_playlist**,nombre_playlist}
 
 Canción={nombre_canción, género, duración}
 
 Contenido={**id_playlist**, nombre_canción}
 
-Artista={**nombre**}
+Artista={**nombre**, nombre_canción}
