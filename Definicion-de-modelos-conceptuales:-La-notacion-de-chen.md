@@ -76,11 +76,14 @@ Esta notación fue propuesta por Peter Chen y es una de las más populares en el
 
      ![participación](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/1ton.jpg)     
 
+    En este ejemplo, la __Cuenta__ es la entidad mandatoría debido a que esta debe existir para poder crear las playlists.
 
 6. #### Roles
 
    El rol de una entidad en una relación se muestra al poner este sobre la linea que une la entidad con la relación. Por 
    ejemplo, en una relación recursiva:
 
+     ![rol-relacion_recursiva](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/relacion_recursiva.jpg)
 
+   La persona con el rol de __seguidor__ sigue a la persona con el rol __seguido.__ 
    
