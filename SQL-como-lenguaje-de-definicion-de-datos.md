@@ -118,7 +118,7 @@ Luego la tabla queda así:
 
 ### Consultar información en Tablas
 
-Para consultar registro previamente creados se emplea la palabra clave __SELECT.__ Vamos a crear algunos registros en la tabla PlayList para ver el funcionamiento de __SELECT__
+Para consultar registro previamente creados se emplea la palabra clave __SELECT.__ Vamos a crear algunos registros en la tabla PlayList para ver el funcionamiento de __SELECT.__ La palabra clave __WHERE__ también es muy importante aquí.
 
        INSERT INTO PlayList Values ('P002', 'Rock');
        INSERT INTO PlayList Values ('P003', 'Clasicos');
@@ -133,6 +133,36 @@ La tabla se vería así:
 | P002 | Rock |
 | P003 | Clasicos |
 | P004 | Mix |
+
+
+       SELECT * FROM PlayList;
+
+Bajo esta instrucción, SQL nos devuelve todos los registros de la tabla _PlayList:_
+
+| P001 | Música Pop | 
+| P002 | Rock |
+| P003 | Clasicos |
+| P004 | Mix |
+
+
+Empleemos la palabra clave __WHERE__:
+
+       SELECT * FROM PlayList WHERE id = 'P001';
+
+Ahora usamos un filtro, SQL nos retorna el registro con _id = 'P001'
+
+| P001 | Música Pop |
+
+
+Podemos filtrar por varias condiciones mediante la palabra clave __AND__:
+
+       SELECT * FROM PlayList WHERE id = 'P002' AND nombre = 'Rock';
+
+Obtenemos:
+
+| P002 | Rock |
+
+(En este caso usar varios filtros no es muy útil debido a que la entidad solo tiene dos atributos)
 
 ### Actualizar información de una Tabla
 
