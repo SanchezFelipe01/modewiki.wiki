@@ -1,4 +1,4 @@
-## ¿Qué es SQL?
+# ¿Qué es SQL?
 
 __SQL__ (Structured Query Language) es un lenguaje para la consulta y administración de la información almacenada un bases de datos. __SQL__ permite realizar operaciones como:
 
@@ -8,7 +8,7 @@ __SQL__ (Structured Query Language) es un lenguaje para la consulta y administra
    * Eliminación de datos
 
 
-### ¿Por qué usar SQL?
+## ¿Por qué usar SQL?
 
 __SQL__ es un lenguaje que presenta facilidades como:
 
@@ -28,11 +28,11 @@ __SQL__ es un lenguaje que presenta facilidades como:
 
 
 
-### Sintaxis de SQL
+## Sintaxis de SQL
 
 A continuación se muestran las instrucciones para las operaciones básicas en __SQL__, se debe tener en cuenta que estas instrucciones pueden variar dependiendo del dialecto que se use.
 
-#### Crear Tablas
+### Crear Tablas
 
 Vamos a crear una tabla para la entidad __PlayList.__ La instrucción es muy simple y muy similar al lenguaje natural:
 
@@ -42,22 +42,99 @@ Vamos a crear una tabla para la entidad __PlayList.__ La instrucción es muy sim
 
 Esta tabla esta incompleta puesto que aun falta sus atributos. Ahora se definirán algunos para esta tabla.
 
-#### Definir Atributos
+      Recuerda...
+      Se debe poner punto y coma (';') una vez termine la instrucción.
+
+### Definir Atributos
 
 Según nuestro ejemplo, la entidad PlayList posee dos atributos: __id__ (su clave primaria) y __nombre.__ Vamos a incluir estos dentro de la declaración de la tabla:
 
        CREATE TABLE PlayList(
-
-        id     CHAR(4 CHAR) NOT NULL,
-        nombre VARCHAR(30 CHAR) NOT NULL,
-
+         id      CHAR(4 CHAR) NOT NULL,
+         nombre  VARCHAR(30 CHAR) NOT NULL,
        );
 
-#### Definir Llaves primarias
+Al definir atributos estos se deben listar dentro de su respectiva tabla, colocando el nombre del atributo seguido de su tipo de dato. Adicionalmente se pueden agregar restricciones a los atributos como se muestra en el ejemplo, la etiqueta _NOT NULL_ indica que dichos atributos no deben permitir valores nulos.
 
-#### Consultar información en Tablas
+       Recuerda...
+       Una vez terminada la declaración de un atributo se debe poner una coma (',') para poder declarar el siguiente atributo.
 
-#### Actualizar información de una Tabla
+### Definir Llaves primarias
 
-#### Eliminar Tablas
+El atributo __id__ de la tabla _PlayList_ aun no está asignado como _clave primaria_ de la tabla. Para definir este atributo como _clave primaria_ se usa la siguiente instrucción después de la creación de la tabla:
+
+       ALTER TABLE PlayList ADD CONSTRAINT PlayList_pk PRIMARY KEY ( id );
+
+
+### Insertar información dentro de un Tabla
+
+Una vez nuestra tabla este creada, podemos insertar registros en ella. Para ello se usa la instrucción INSERT:
+
+      INSERT INTO PlayList Values ('P001', 'Música Pop');
+
+Después de ejecutar esta línea la tabla PlayList tendrá un registro identificado mediante el _id = 'P001'_.
+
+| id | nombre | 
+| ----------- | ----------- | 
+| P001| Música Pop | 
+
+Es importante aclara que la anterior instrucción solo funcionará correctamente si se le pasan los datos en el orden adecuado, es decir, como al momento de crear la tabla declaramos primero el atributo _id_ y luego el atributo _nombre_ entonces a la hora de insertar debemos pasar los atributos en ese mismo orden. De no hacer esto podría ocurrir un error, como por ejemplo asignar una cadena de caracteres a un atributo de tipo INTERGER.
+
+Para evitar esto, podemos modificar un poco la instrucción INSERT. Crearemos una entidad __Prueba__ para dar el ejemplo:
+
+       CREATE TABLE Prubea(
+         campo1 VARCHAR(30 CHAR) NOT NULL,
+         campo2 VARCHAR(30 CHAR),
+         campo3 VARCHAR(30 CHAR),
+         campo4 VARCHAR(30 CHAR),
+         campo5 VARCHAR(30 CHAR),
+       );
+
+       ALTER TABLE Prueba ADD CONSTRAINT Prueba_pk PRIMARY KEY ( campo1 );
+
+Ahora usamos al instrucción INSERT para agregar un registro:
+
+       INSERT INTO Prueba Values ('atributo1', 'atributo2', 'atributo3', 'atributo4', 'atributo5');
+
+La tabla Prueba se ve así:
+
+| campo1 | campo2 | campo3 | campo4 | campo5 | 
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| atributo1 | atributo2 | atributo3 | atributo4 | atributo5 |
+
+
+Ahora supongamos que queremos añadir un registro solo con CAMPO1 y CAMPO3. Se usa INSERT de la siguiente manera:
+
+       INSERT INTO Prueba (campo1, campo3) VALUES ('atributo11', 'atributo33');
+
+
+Luego la tabla queda así: 
+
+| campo1 | campo2 | campo3 | campo4 | campo5 | 
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| atributo1 | atributo2 | atributo3 | atributo4 | atributo5 |
+| atributo11 |  | atributo33 | | |
+
+
+### Consultar información en Tablas
+
+Para consultar registro previamente creados se emplea la palabra clave __SELECT.__ Vamos a crear algunos registros en la tabla PlayList para ver el funcionamiento de __SELECT__
+
+       INSERT INTO PlayList Values ('P002', 'Rock');
+       INSERT INTO PlayList Values ('P003', 'Clasicos');
+       INSERT INTO PlayList Values ('P004', 'Mix');
+
+
+La tabla se vería así:
+
+| id | nombre | 
+| ----------- | ----------- | 
+| P001 | Música Pop | 
+| P002 | Rock |
+| P003 | Clasicos |
+| P004 | Mix |
+
+### Actualizar información de una Tabla
+
+### Eliminar Tablas
 
