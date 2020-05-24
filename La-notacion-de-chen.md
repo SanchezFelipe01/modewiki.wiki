@@ -44,15 +44,15 @@ Para mostrar los elementos de esta notación usaremos como ejemplo el servicio d
    relacionar con otra en una __relación binaria__ , con varias en una __relación n-aria__ y con ella misma en un tipo de 
    relación llamada __relación recursiva.__
 
-   * Relación binaria:
+   * _Relación binaria:_ En nuestro ejemplo, existen PlayList asociadas a una cuenta. La relación Cuenta-Tiene-PlayList se muestra a continuación.
 
      ![Relación binaria](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/relacion_binario.jfif)
 
-   * Relación n-aria(ternaria):
+   * _Relación n-aria(ternaria):_ En __Spotify__ las personas pueden crear cuentas para escuchar su música. Estas cuentas trabajan sobre un dispositivo electronico (smartphone, smartTV, computador, etc.). Esta situación se puede modelar con una relación ternaria entre las entidades __Persona, Cuenta__ y __Dispositivo.__ 
 
      ![Relación n-aria](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/relacion_naria.jfif)
 
-   * Relación recursiva:
+   * _Relación recursiva:_ Las relaciones recursivas ocurren cuando dos objetos del mismo tipo interactúan. En el caso de la plataforma, las personas pueden seguirse entre sí.
 
      ![Relación recursiva](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/relacion_recursiva.jpg)
 
@@ -64,15 +64,15 @@ Para mostrar los elementos de esta notación usaremos como ejemplo el servicio d
 
    La notación de Peter Chen nos permite construir relaciones **De 1 a 1**, **De 1 a muchos** y **De muchos a muchos.**
 
-   * Relación de 1 a 1:  
+   * _Relación de 1 a 1:_ En __Spotify__ una Persona solo puede tener una cuenta. Esto se debe a que en el momento de registrarse cada individuo debe proporcionar un correo electrónico (que actúa como su __clave primaria__ ), la plataforma al momento de enviar la solicitud de registro busca en su base de datos si el email proporcionado existe desde antes, si es así el registro se invalida. 
 
      ![1 to 1](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/1to1.jpg)
 
-   * Relación de 1 a muchos:
+   * _Relación de 1 a muchos:_ Una vez tengas tu cuenta, puedes agrupar canciones de la forma que quieras mediante las Listas de Reproducción o __PlayList.__ Puedes crear tantas listas como quieras... o no crear ninguna.
 
      ![Relación 1 a muchos](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/1ton.jpg)
 
-   * Relación de muchos a muchos:
+   * _Relación de muchos a muchos:_ Puedes agregar una canción a la cantidad de playlists que desees. Esto es reciproco, tus playlists pueden tener las canciones que quieras.
 
      ![n to n](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/nton.jpg)
 
