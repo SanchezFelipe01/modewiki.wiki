@@ -71,5 +71,16 @@ Esta notación fue propuesta por Peter Chen y es una de las más populares en el
 
 5. #### Participación
 
-   
+   Para ilustrar la idea de participación se usará la anterior relación de 1 a muchos. Las entidades que son opcionales 
+   presentan un circulo blanco en la linea que las une al rombo que representa la relación.
+
+     ![participación](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/1ton.jpg)     
+
+
+6. #### Roles
+
+   El rol de una entidad en una relación se muestra al poner este sobre la linea que une la entidad con la relación. Por 
+   ejemplo, en una relación recursiva:
+
+
    
