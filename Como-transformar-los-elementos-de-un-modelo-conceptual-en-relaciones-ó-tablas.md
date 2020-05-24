@@ -1,6 +1,6 @@
 Una vez ha sido construido el modelo conceptual se tienen los elementos necesarios para empezar con la transformación del mismo hacia las tablas SQL. Dicha transformación puede ser descrita por los tres tipos de tablas que esta produce (la ilustración de cada situación se hará basada en el modelo conceptual construido previamente usando SQL):
 
-![https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/modeloER.jpg](Modelo ER)
+![Modelo ER](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/modeloER.jpg)
 
 1. Tabla SQL con la misma información de contenido que la entidad original de la cual se deriva: este tipo de transformación ocurre en entidades con relaciones binarias, relaciones binarias recursivas y relaciones n-arias de todas las cardinalidades.
 
@@ -10,25 +10,25 @@ Una vez ha sido construido el modelo conceptual se tienen los elementos necesari
 
 ### Relación binaria
 
-CREATE TABLE cuenta (
-    usuario     VARCHAR2(30 CHAR) NOT NULL,
-    contraseña  VARCHAR2(30 CHAR) NOT NULL,
-    tipo        VARCHAR2(30 CHAR) NOT NULL,
-    id          CHAR(4 CHAR) NOT NULL
-);
+`CREATE TABLE cuenta (
+    `usuario     VARCHAR2(30 CHAR) NOT NULL,`
+    `contraseña  VARCHAR2(30 CHAR) NOT NULL,`
+    `tipo        VARCHAR2(30 CHAR) NOT NULL,`
+    `id          CHAR(4 CHAR) NOT NULL`
+);`
 
-ALTER TABLE cuenta ADD CONSTRAINT pk_cuenta PRIMARY KEY ( usuario );
+`ALTER TABLE cuenta ADD CONSTRAINT pk_cuenta PRIMARY KEY ( usuario );`
 
-CREATE TABLE playlist (
+`CREATE TABLE playlist (
     id      CHAR(4 CHAR) NOT NULL,
     nombre  VARCHAR2(30 CHAR) NOT NULL
-);
+);`
 
-ALTER TABLE playlist ADD CONSTRAINT pk_playlist PRIMARY KEY ( id );
+`ALTER TABLE playlist ADD CONSTRAINT pk_playlist PRIMARY KEY ( id );`
 
-ALTER TABLE cuenta
-    ADD CONSTRAINT "fk_cuenta_playlist" FOREIGN KEY ( id )
-        REFERENCES playlist ( id );
+`ALTER TABLE cuenta`
+    `ADD CONSTRAINT "fk_cuenta_playlist" FOREIGN KEY ( id )`
+        `REFERENCES playlist ( id );`
 
 ### Relación binaria recursiva
 
