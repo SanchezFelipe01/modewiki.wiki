@@ -26,7 +26,6 @@
 
 [SQL como lenguaje de definición de datos](https://github.com/SanchezFelipe01/modewiki/wiki/SQL-como-lenguaje-de-definicion-de-datos)
 
-
 [SQL: Transformar un modelo conceptual en tablas](https://github.com/SanchezFelipe01/modewiki/wiki/Como-transformar-los-elementos-de-un-modelo-conceptual-en-relaciones-ó-tablas)
 
 
