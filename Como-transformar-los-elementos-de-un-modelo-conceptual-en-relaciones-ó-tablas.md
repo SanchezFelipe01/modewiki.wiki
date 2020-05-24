@@ -10,105 +10,18 @@ Una vez ha sido construido el modelo conceptual se tienen los elementos necesari
 
 ### Relación binaria
 
-`CREATE TABLE cuenta (
-    `usuario     VARCHAR2(30 CHAR) NOT NULL,`
-    `contraseña  VARCHAR2(30 CHAR) NOT NULL,`
-    `tipo        VARCHAR2(30 CHAR) NOT NULL,`
-    `id          CHAR(4 CHAR) NOT NULL`
-);`
 
-`ALTER TABLE cuenta ADD CONSTRAINT pk_cuenta PRIMARY KEY ( usuario );`
-
-`CREATE TABLE playlist (
-    id      CHAR(4 CHAR) NOT NULL,
-    nombre  VARCHAR2(30 CHAR) NOT NULL
-);`
-
-`ALTER TABLE playlist ADD CONSTRAINT pk_playlist PRIMARY KEY ( id );`
-
-`ALTER TABLE cuenta`
-    `ADD CONSTRAINT "fk_cuenta_playlist" FOREIGN KEY ( id )`
-        `REFERENCES playlist ( id );`
 
 ### Relación binaria recursiva
 
-CREATE TABLE persona (
-    email          VARCHAR2(50 CHAR) NOT NULL,
-    nombre         VARCHAR2(50 CHAR) NOT NULL,
-    email_seguido  VARCHAR2(50 CHAR) NOT NULL
-);
 
-ALTER TABLE persona ADD CONSTRAINT pk_persona PRIMARY KEY ( email );
-
-ALTER TABLE persona
-    ADD CONSTRAINT fk_persona_persona FOREIGN KEY ( email_seguido )
-        REFERENCES persona ( email );
 
 ### Relación n-aria (ternaria)
 
-CREATE TABLE persona (
-    email   VARCHAR2(50 CHAR) NOT NULL,
-    nombre  VARCHAR2(50 CHAR) NOT NULL
-);
 
-ALTER TABLE persona ADD CONSTRAINT pk_persona PRIMARY KEY ( email );
 
-CREATE TABLE dispositivo (
-    tipo            VARCHAR2(50 CHAR) NOT NULL,
-);
+### Relacion binaria con cardinalidad "muchos a muchos" (M:N) 
 
-CREATE TABLE cuenta (
-    usuario     VARCHAR2(30 CHAR) NOT NULL,
-    contraseña  VARCHAR2(30 CHAR) NOT NULL,
-    tipo        VARCHAR2(30 CHAR) NOT NULL
-);
 
-ALTER TABLE cuenta ADD CONSTRAINT pk_cuenta PRIMARY KEY ( usuario );
-
-CREATE TABLE vinculacion (
-    email                       VARCHAR2(50 CHAR) NOT NULL,
-    usuario                     VARCHAR2(30 CHAR) NOT NULL,
-    tipo                        VARCHAR2(50 CHAR) NOT NULL,
-);
-
-ALTER TABLE vinculacion
-    ADD CONSTRAINT fk_vinculacion_dispositivo FOREIGN KEY ( tipo )
-        REFERENCES dispositivo ( tipo );
-
-ALTER TABLE vinculacion
-    ADD CONSTRAINT fk_vinculacion_persona FOREIGN KEY ( email )
-        REFERENCES persona ( email );
-
-ALTER TABLE vinculacion
-    ADD CONSTRAINT fk_vinculacion_cuenta FOREIGN KEY ( usuario )
-        REFERENCES cuenta ( usuario );
-
-# Relacion binaria con cardinalidad "muchos a muchos" (M:N) 
-
-CREATE TABLE playlist (
-    id      CHAR(4 CHAR) NOT NULL,
-    nombre  VARCHAR2(30 CHAR) NOT NULL
-);
-
-ALTER TABLE playlist ADD CONSTRAINT pk_playlist PRIMARY KEY ( id );
-
-CREATE TABLE cancion (
-    nombre    VARCHAR2(30 CHAR) NOT NULL,
-    género    VARCHAR2(15 CHAR) NOT NULL,
-    duración  NUMBER(4) NOT NULL,
-);
-
-CREATE TABLE playlistcancion (
-    playlist_id CHAR(4 CHAR) NOT NULL
-    nombre VARCHAR2(30 CHAR) 
-);
-
-ALTER TABLE playlistcancion ADD CONSTRAINT pk_playlist PRIMARY KEY ( id );
-ALTER TABLE playlistcancion 
-     ADD CONSTRAINT fk_playlist_cancion FOREIGN KEY (id)
-        REFERENCES playlist (id);
-ALTER TABLE playlistcancion 
-     ADD CONSTRAINT fk_cancion_playlist FOREIGN KEY (nombre)
-        REFERENCES cancion (nombre);
 
 Puede consultar más acerca de cada patrón exacto de transformación para todas las posibilidades [aquí](https://drive.google.com/open?id=1JtdDRpGrvcCESjbtGSnQFjiMzk4k5nPZ)
