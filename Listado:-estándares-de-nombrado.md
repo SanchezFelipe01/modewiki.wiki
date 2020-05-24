@@ -30,7 +30,7 @@ La comunidad internacional adopta por un conjunto de características que recomi
 | ----------- | ----------- | ----------- | ----------- |
 | Edad | EdadPersonas | conjunto de las posibles edades de una persona | número entero, tamaño 2, rango 0 hasta 100|
 
-* La definición de los dominios se hace mediante conjuntos que representen ya bien sea por extensión o comprensión la descripción de los elementos que hacen parte del mismo.
+* La definición de los dominios se hace mediante lenguaje natural (muy especifico) o conjuntos que representen ya bien sea por extensión o comprensión la descripción de los elementos que hacen parte del mismo.
 
 ### Tablas
 
