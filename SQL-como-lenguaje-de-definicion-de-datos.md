@@ -21,7 +21,7 @@ __SQL__ es un lenguaje que presenta facilidades como:
    * __Tipos de valores:__
 
 
-#Working on
+# Working on...
 
 ### Sintaxis de SQL
 
