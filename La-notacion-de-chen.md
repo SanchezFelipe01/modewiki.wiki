@@ -2,13 +2,17 @@
 
 Esta notación fue propuesta por Peter Chen y es una de las más populares en el mundo para ilustrar el diseño lógico de las bases de datos relacionales.
 
+Para mostrar los elementos de esta notación usaremos como ejemplo el servicio de reproducción de música online __Spotify__, el cual requiere guardar información sobre sus usuarios, artistas, canciones, etc. (El ejemplo se desarrollará a fondo más adelante). 
+
 1. #### Entidades
+
+   En el [Modelo conceptual](https://github.com/SanchezFelipe01/modewiki/wiki/El-modelo-conceptual) vimos que las entidades tienen la función de guardar información relevante sobre los entes participantes de la situación modelada. En este caso se ilustra la entidad Cuenta.
 
    Las entidades en esta notación se representan mediante rectángulos con su nombre dentro de ellos. 
 
    ![Entidad](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/entidad.jpg)
 
-   Las entidades débiles se presentan con dos rectángulos encerrando el nombre de la entidad.
+   Las entidades débiles se presentan con dos rectángulos encerrando el nombre de la entidad. __Canción__ es una entidad débil ya que su nombre no basta para identificarse de manera única (pueden existir dos canciones distintas con el mismo nombre).
 
    ![Entidad débil](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/entidad_debil.jpg)
 
@@ -18,10 +22,13 @@ Esta notación fue propuesta por Peter Chen y es una de las más populares en el
 
 2. #### Atributos
 
-   Los atributos se pitan como elipses que contienen en su interior el nombre y están unidos a su entidad mediante una 
-   línea.
+   Los atributos guardan la información relevante de las entidades, se pitan como elipses que contienen en su interior el nombre y están unidos a su entidad mediante una línea.
+
+   El atributo __contraseña__ es uno de los atributos de la entidad __Cuenta__ el cual se requiere conocer pues es necesario para que los usuarios puedan acceder a la plataforma.
 
    ![Entidad-atributo](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/entidad-atributo.jpg)
+
+   __Cuenta__ es una entidad fuerte y por lo tanto debe tener una __Llave primaria__ única para identificarla entre todas las demás cuentas. El atributo __usuario__ es este identificador pues __Spotify__ no permite que existan dos usuarios iguales.
 
    Las llaves o claves primarias son atributos que tienen su nombre subrayado.
 
@@ -34,7 +41,7 @@ Esta notación fue propuesta por Peter Chen y es una de las más populares en el
 3. #### Relaciones
 
    Las relaciones se representan con rombos que unen a las entidades que participan en la relación. Una entidad se puede 
-   relacionar con otra en un __relación binaria__ , con varias en una __relación n-aria__ y con ella misma en un tipo de 
+   relacionar con otra en una __relación binaria__ , con varias en una __relación n-aria__ y con ella misma en un tipo de 
    relación llamada __relación recursiva.__
 
    * Relación binaria:
