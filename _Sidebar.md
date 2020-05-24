@@ -20,9 +20,7 @@
 
 [Las restricciones de integridad](https://github.com/SanchezFelipe01/modewiki/wiki/Las-restricciones-de-integridad)
 
-## LISTADOS
-
-[Estándares de nombrado](https://github.com/SanchezFelipe01/modewiki/wiki/Listado:-estándares-de-nombrado)
+[Representar una base de datos en el modelo relacional](https://github.com/SanchezFelipe01/modewiki/wiki/El-proceso-para-representar-una-base-de-datos-en-el-modelo-relacional)
 
 ## SQL
 
@@ -33,3 +31,7 @@
 [SQL: Transformar un modelo conceptual en tablas](https://github.com/SanchezFelipe01/modewiki/wiki/Como-transformar-los-elementos-de-un-modelo-conceptual-en-relaciones-ó-tablas)
 
 [SQL: Como usar una instrucción INSERT para llenar una base de datos](https://github.com/SanchezFelipe01/modewiki/wiki/Usar-una-instruccion-INSERT-para-llenar-una-base-de-datos)
+
+## LISTADOS
+
+[Estándares de nombrado](https://github.com/SanchezFelipe01/modewiki/wiki/Listado:-estándares-de-nombrado)
