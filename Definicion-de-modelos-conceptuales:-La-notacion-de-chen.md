@@ -12,9 +12,9 @@ Esta notación fue propuesta por Peter Chen y es una de las más populares en el
 
    ![Entidad débil](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/entidad_debil.jpg)
 
-       Estándar:
+       Recuerda...
 
-       Recuerda que los nombres de las relaciones empiezan con letra mayúscula y siempre deben estar en singular.
+       que los nombres de las entidades empiezan con letra mayúscula y siempre deben estar en singular.
 
 2. #### Atributos
 
@@ -27,9 +27,9 @@ Esta notación fue propuesta por Peter Chen y es una de las más populares en el
 
    ![Entidad-llave](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/entidad-llave.jpg)
 
-       Estándar:
+       Recuerda...
 
-       Los atributos se escriben en minúscula y deben ser concisos y claros.
+       que los atributos se escriben en minúscula y deben ser concisos y claros.
 
 3. #### Relaciones
 
