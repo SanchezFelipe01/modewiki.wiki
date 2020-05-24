@@ -40,7 +40,18 @@ Vamos a crear una tabla para la entidad __PlayList.__ La instrucción es muy sim
 
        );
 
+Esta tabla esta incompleta puesto que aun falta sus atributos. Ahora se definirán algunos para esta tabla.
+
 #### Definir Atributos
+
+Según nuestro ejemplo, la entidad PlayList posee dos atributos: __id__ (su clave primaria) y __nombre.__ Vamos a incluir estos dentro de la declaración de la tabla:
+
+       CREATE TABLE PlayList(
+
+        id     CHAR(4 CHAR) NOT NULL,
+        nombre VARCHAR(30 CHAR) NOT NULL,
+
+       );
 
 #### Definir Llaves primarias
 
