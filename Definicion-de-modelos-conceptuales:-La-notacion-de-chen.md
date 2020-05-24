@@ -76,7 +76,7 @@ Esta notación fue propuesta por Peter Chen y es una de las más populares en el
 
      ![participación](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/1ton.jpg)     
 
-    En este ejemplo, la __Cuenta__ es la entidad mandatoría debido a que esta debe existir para poder crear las playlists.
+    En este ejemplo, la __Cuenta__ es la entidad mandatoria debido a que esta debe existir para poder crear las playlists.
 
 6. #### Roles
 
@@ -86,4 +86,8 @@ Esta notación fue propuesta por Peter Chen y es una de las más populares en el
      ![rol-relacion_recursiva](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/relacion_recursiva.jpg)
 
    La persona con el rol de __seguidor__ sigue a la persona con el rol __seguido.__ 
+
+     Recomendación:
+     A la hora de crear una base de datos no es buena idea tener relaciones en donde ambas entidades sean mandatorias 
+     debido a que esto imposibilitaría la creación de instancias de ambas entidades.
    
