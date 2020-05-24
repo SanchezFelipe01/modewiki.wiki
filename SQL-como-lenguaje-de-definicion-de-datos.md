@@ -27,13 +27,26 @@ __SQL__ es un lenguaje que presenta facilidades como:
       * _DATETIME:_ Tipo de dato que almacena fechas. 
 
 
-# Working on...
 
 ### Sintaxis de SQL
 
+A continuación se muestran las instrucciones para las operaciones básicas en __SQL__, se debe tener en cuenta que estas instrucciones pueden variar dependiendo del dialecto que se use.
+
 #### Crear Tablas
+
+Vamos a crear una tabla para la entidad __PlayList.__ La instrucción es muy simple y muy similar al lenguaje natural:
+
+       CREATE TABLE PlayList(
+
+       );
 
 #### Definir Atributos
 
 #### Definir Llaves primarias
+
+#### Consultar información en Tablas
+
+#### Actualizar información de una Tabla
+
+#### Eliminar Tablas
 
