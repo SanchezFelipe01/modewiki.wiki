@@ -10,18 +10,18 @@ Una vez ha sido construido el modelo conceptual se tienen los elementos necesari
 
 ### Relación binaria
 
-
+![binaryrelationship](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/BinaryRelationship.JPG)
 
 ### Relación binaria recursiva
 
-
+![recursivebinaryrelationship](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/RecursiveBinaryRelationship.JPG)
 
 ### Relación n-aria (ternaria)
 
-
+![n-aryrelationship](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/N-aryTernaryRelationship.JPG)
 
 ### Relacion binaria con cardinalidad "muchos a muchos" (M:N) 
 
-
+![manytomanyrelationship](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/ManyToManyRelationship.JPG)
 
 Puede consultar más acerca de cada patrón exacto de transformación para todas las posibilidades [aquí](https://drive.google.com/open?id=1JtdDRpGrvcCESjbtGSnQFjiMzk4k5nPZ)
