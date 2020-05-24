@@ -32,6 +32,6 @@
 
 [SQL para la definición de la estructura de una base de datos y sus restricciones](https://github.com/SanchezFelipe01/modewiki/wiki/SQL-para-la-definicion-de-la-estructura-de-una-base-de-datos-y-sus-restricciones)
 
-[SQL: Como usar una instrucción INSERT para llenar una base de datos](https://github.com/SanchezFelipe01/modewiki/wiki/SQL:-Usar-una-instruccion-INSERT-para-llenar-una-base-de-datos)
+[SQL: Transformar un modelo conceptual en tablas](https://github.com/SanchezFelipe01/modewiki/wiki/Como-transformar-los-elementos-de-un-modelo-conceptual-en-relaciones-ó-tablas)
 
-[Transformar un modelo conceptual en tablas](https://github.com/SanchezFelipe01/modewiki/wiki/Como-transformar-los-elementos-de-un-modelo-conceptual-en-relaciones-ó-tablas)
+[SQL: Como usar una instrucción INSERT para llenar una base de datos](https://github.com/SanchezFelipe01/modewiki/wiki/SQL:-Usar-una-instruccion-INSERT-para-llenar-una-base-de-datos)
