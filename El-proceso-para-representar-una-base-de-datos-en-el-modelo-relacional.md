@@ -112,7 +112,7 @@ Canción={nombre_canción, género, duración, fecha_publicación,**id_playlist*
 | ICY | k-pop | 400 | 02/10/2019 |P001 | Itzy |
 | Toothbrush | pop | 250 | 30/05/2015 | P027 | DNCE |
 | Dance Monkey | pop | 325 | 11/12/2019 | P013 | Tones and I |
-| Mi Suerte | 415 | pop | 03/07/2018 | P115 | Morat |
+| Mi Suerte | pop | 415 | 03/07/2018 | P115 | Morat |
 | Another Love | alternative | 210 | 25/01/2019 | P502 | Tom Oddell |
 
 
