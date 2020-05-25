@@ -65,7 +65,7 @@ Una vez ha sido construido el modelo conceptual se tienen los elementos necesari
 
 **tabla persona**
 
-| email | nombre | email_seguido |
+| email_seguido | nombre | email |
 | ----------- | ----------- | ----------- | 
 | juanjose@hotmail.com | Juan José Valencia | felipe@outlook.com | 
 | felipe@outlook.com | Luis Felipe Sanchez | juanjose@hotmail.com |
