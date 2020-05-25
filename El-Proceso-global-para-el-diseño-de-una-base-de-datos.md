@@ -33,5 +33,5 @@ Las bases de datos son herramientas que nos ayudan tanto a almacenar informació
 ### Fuentes
 
 - Teorey T. Lightstone S. Nadeau T. Jagadish H.V. _Database modeling and design: logical design_ ,quinta edición, 1998. Cap 1, pag 3-9
-- Mapa mental de clase: [https://drive.google.com/open?id=1hK6xDvfi2nFy8NCFo7Uar5n-vJzZ54oP](https://drive.google.com/open?id=1hK6xDvfi2nFy8NCFo7Uar5n-vJzZ54oP)
+- [Mapa mental de clase](https://drive.google.com/open?id=1hK6xDvfi2nFy8NCFo7Uar5n-vJzZ54oP)
 - [Modelo Relacional](https://es.wikipedia.org/wiki/Modelo_relacional)
