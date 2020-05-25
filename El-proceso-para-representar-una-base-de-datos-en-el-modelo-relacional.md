@@ -107,12 +107,12 @@ Canción={nombre_canción, género, duración, fecha_publicación,**id_playlist*
 
 **tabla canción**
 
-| nombre_canción | género | duración | id_playlist | nombre_artista |
-| ----------- | ----------- | ----------- | ----------- | ----------- | 
-| ICY | k-pop | 400 | P001 | Itzy |
-| Toothbrush | pop |250 | P027 | DNCE |
-| Dance Monkey | pop | 325 | P013 | Tones and I |
-| Suerte | 415 | pop | P115 | Morat |
-| Another Love | alternative |210 | P502 | Tom Oddell |
+| nombre_canción | género | duración | fecha_publicación | id_playlist | nombre_artista |
+| ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | 
+| ICY | k-pop | 400 | 02/10/2019 |P001 | Itzy |
+| Toothbrush | pop | 250 | 30/05/2015 | P027 | DNCE |
+| Dance Monkey | pop | 11/12/2019 |325 | P013 | Tones and I |
+| Mi Suerte | 415 | pop | 03/07/2018 |P115 | Morat |
+| Another Love | alternative | 25/01/2019 |210 | P502 | Tom Oddell |
 
 
