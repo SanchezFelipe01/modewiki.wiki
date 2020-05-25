@@ -110,9 +110,9 @@ Canción={nombre_canción, género, duración, fecha_publicación,**id_playlist*
 | nombre_canción | género | duración | id_playlist | nombre_artista |
 | ----------- | ----------- | ----------- | ----------- | ----------- | 
 | ICY | k-pop | 400 | P001 | Itzy |
-| Toothbrush | 250 | P027 | DNCE |
-| Dance Monkey | 325 | P013 | Tones and I |
-| Suerte | 415 | P115 | Morat |
-| Another Love | 210 | P502 | Tom Oddell |
+| Toothbrush | pop |250 | P027 | DNCE |
+| Dance Monkey | pop | 325 | P013 | Tones and I |
+| Suerte | 415 | pop | P115 | Morat |
+| Another Love | alternative |210 | P502 | Tom Oddell |
 
 
