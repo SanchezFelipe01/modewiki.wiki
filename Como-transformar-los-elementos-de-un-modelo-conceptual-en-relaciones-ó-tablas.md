@@ -83,16 +83,9 @@ Una vez ha sido construido el modelo conceptual se tienen los elementos necesari
 
 **tabla cancion**
 
-| nombre | genero | duracion |
-| ----------- | ----------- | ----------- | 
-| FANCY | k-pop | 300 | 
-| No Tears Left To Cry | pop | 250 |
-
-**tabla playlistcancion**
-
-| id | nombre |
-| ----------- | ----------- |
-| P001 | FANCY |
-| P027 | No Tears Left To Cry |
+| nombre | genero | duracion | id |
+| ----------- | ----------- | ----------- | ----------- |
+| FANCY | k-pop | 300 | P001 | 
+| No Tears Left To Cry | pop | 250 | P027 | 
 
 Puede consultar más acerca de cada patrón exacto de transformación para todas las posibilidades [aquí](https://drive.google.com/open?id=1JtdDRpGrvcCESjbtGSnQFjiMzk4k5nPZ)
