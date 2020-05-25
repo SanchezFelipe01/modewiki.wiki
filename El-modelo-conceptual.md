@@ -56,3 +56,8 @@ La **Participación** de una relación especifica la existencia de cada entidad 
      opcional para poder evitar la dependencia de cada una con la otra. 
 
 El **Rol** de una relación permite definir el papel específico que desempeña una entidad al relacionarse con otra(s). El rol de una entidad por lo general es más útil cuando se trabaja con relaciones _recursivas_ (que se dan cuando una entidad se relaciona con ella misma) con el fin de poder hacer una distinción clara al interpretar la relación. Por ejemplo si una persona sigue a otra persona es mucho más sencillo distinguir mediante el uso de roles quien es el "seguidor" y quien el "seguido".
+
+### Fuentes
+
+- Mapa mental de clase: [https://drive.google.com/open?id=1gF_PDB2svmuq1yIYqbGDOBbSa_dvxBqy)
+- [Modelo Entidad-Relacion](https://es.wikipedia.org/wiki/Modelo_entidad-relación)
