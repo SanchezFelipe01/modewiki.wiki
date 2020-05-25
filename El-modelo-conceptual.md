@@ -59,5 +59,5 @@ El **Rol** de una relación permite definir el papel específico que desempeña 
 
 ### Fuentes
 
-- [Mapa mental de clase:](https://drive.google.com/open?id=1gF_PDB2svmuq1yIYqbGDOBbSa_dvxBqy)
+- [Mapa mental de clase](https://drive.google.com/open?id=1gF_PDB2svmuq1yIYqbGDOBbSa_dvxBqy)
 - [Modelo Entidad-Relacion](https://es.wikipedia.org/wiki/Modelo_entidad-relación)
