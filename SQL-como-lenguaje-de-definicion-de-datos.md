@@ -151,7 +151,7 @@ Empleemos la palabra clave __WHERE__:
 
        SELECT * FROM PlayList WHERE id = 'P001';
 
-Ahora usamos un filtro, SQL nos retorna el registro con _id = 'P001'
+Ahora usamos un filtro, SQL nos retorna el registro con _id = 'P001'_
 
 | id | nombre | 
 | ----------- | ----------- | 
