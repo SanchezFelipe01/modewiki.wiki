@@ -10,16 +10,35 @@ DB={Persona, Dispositivo, Cuenta, Playlist, Canción, Artista}
 
 Persona={**email**, nombre_persona, **email_seguido**}
 
-Dispositivo={tipo_dispositivo}
+Dispositivo={tipo_dispositivo, **email**, **usuario**}
+
+Vinculación={**email**,**usuario**}
 
 Cuenta={**usuario**, contraseña, tipo_cuenta, **id_playlist**}
 
-Vinculación={**email**,**tipo_dispositivo**,**usuario**}
+Playlist={**id_playlist**,nombre_playlist, **usuario**}
 
-Playlist={**id_playlist**,nombre_playlist}
+Artista={**nombre_artista**}
 
-Canción={nombre_canción, género, duración}
+Canción={nombre_canción, género, duración, fecha_publicación,**id_playlist** ,**nombre_artista**}
 
-Contenido={**id_playlist**, nombre_canción}
+## Definición de los dominios
 
-Artista={**nombre**, nombre_canción}
+| Atributo | Nombre Dominio | Significado | Definición |
+| ----------- | ----------- | ----------- | ----------- |
+| email | EmailPersonas | conjunto de las posibles direcciones de email de una persona que va a crear una cuenta | CHARACTER, size 30|
+| nombre_persona | NombrePersonas | conjunto de los posibles nombres de una persona que va a crear una cuenta | CHARACTER, size 30 |
+| tipo_dispositivo | TipoDispositivos | conjunto de los posibles tipos de dispositivo que una persona puede vincular con su cuenta | CHARACTER, size 30, valores: { ESTEREO, MOVIL, TV }|
+| tipo_cuenta | TipoCuentas | conjunto de los posibles tipos de cuentas que un usuario puede tener | CHARACTER, size 30, values: { PREMIUM, GRATIS }
+| contraseña | ContraseñaCuentas | conjunto de las posibles contraseñas que un usuario puede definir para iniciar sesión con una cuenta | ALPHANUMERIC, size 30 |
+| usuario | UsuarioCuentas | conjunto de todos los posibles usuarios que un usuario puede definir para ser identificado | ALPHANUMERIC, size 30 |
+| id_playlist | IdPlaylist | conjunto de todos los posibles id's que se pueden generar al crear una nueva playlist | CHARACTER, size 4, range P001 to P999 |
+| nombre_playlist | NombrePlaylist | conjunto de los posibles nombres que una persona puede usar para sus playlist | CHARACTER, tamaño 30 | 
+| nombre_canción | NombreCanciones | conjunto de los posibles nombres que una canción puede tener | CHARACTER, size 30 |
+| género | GéneroCanciones | conjunto de los posibles géneros en los que una canción puede clasificarse | CHARACTER, size 30 |
+| duración | DuraciónCanciones | conjuntos de las posibles duraciones que una canción puede tener | NUMERIC, size 4 |
+| fecha_publicación | FechaPublicaciones | conjunto de las posibles fechas en las que una canción puede haberse publicado | DATE, condition: fecha_publicación > 01/06/2020 |
+| nombre_artista | NombreArtistas | conjunto de los posibles nombres artísticos que un artista puede tener | CHARACTER, size 30 |
+| nombre | NombrePersonas | conjunto de los posibles nombres de una persona que va a crear una cuenta | CHARACTER, tamaño 30 |
+
+## Tablas
