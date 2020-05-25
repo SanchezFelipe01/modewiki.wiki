@@ -10,6 +10,8 @@ Una vez ha sido construido el modelo conceptual se tienen los elementos necesari
 
 ### Relación binaria
 
+***
+
 ![binaryrelationship](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/BinaryRelationship.JPG)
 
 **tabla cuenta**
@@ -48,6 +50,8 @@ Una vez ha sido construido el modelo conceptual se tienen los elementos necesari
 
 ### Relación n-aria (ternaria)
 
+***
+
 ![n-aryrelationship](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/N-aryTernaryRelationship.JPG)
 
 **tabla persona**
@@ -78,8 +82,11 @@ Una vez ha sido construido el modelo conceptual se tienen los elementos necesari
 | ESTEREO | juanjose@hotmail.com | backtojuan |
 | MOVIL | felipe@outlook.com | sanchezfelipe |
 
+***
 
 ### Relación binaria recursiva
+
+***
 
 ![recursivebinaryrelationship](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/RecursiveBinaryRelationship.JPG)
 
@@ -90,7 +97,11 @@ Una vez ha sido construido el modelo conceptual se tienen los elementos necesari
 | juanjose@hotmail.com | Juan José Valencia | felipe@outlook.com | 
 | felipe@outlook.com | Luis Felipe Sanchez | juanjose@hotmail.com |
 
+***
+
 ### Relacion binaria con cardinalidad "muchos a muchos" (M:N) 
+
+***
 
 ![manytomanyrelationship](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/ManyToManyRelationship.JPG)
 
@@ -108,4 +119,8 @@ Una vez ha sido construido el modelo conceptual se tienen los elementos necesari
 | FANCY | k-pop | 300 | P001 | 
 | No Tears Left To Cry | pop | 250 | P027 | 
 
+***
+
 Puede consultar más acerca de cada patrón exacto de transformación para todas las posibilidades [aquí](https://drive.google.com/open?id=1JtdDRpGrvcCESjbtGSnQFjiMzk4k5nPZ)
+
+***
