@@ -26,6 +26,8 @@ Una vez ha sido construido el modelo conceptual se tienen los elementos necesari
 | P001 | Kpop essentials | backtojuan |
 | P027 | pop favorites | sanchezfelipe |
 
+***
+
 ![BinaryRelationship2](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/BinaryRelationship2.JPG)
 
 **tabla artista**
@@ -42,6 +44,7 @@ Una vez ha sido construido el modelo conceptual se tienen los elementos necesari
 | FANCY | k-pop | 300 | TWICE | 14/02/2019 |
 | No Tears Left To Cry | pop | 250 | Ariana Grande | 21/04/2018 |
 
+***
 
 ### Relación n-aria (ternaria)
 
