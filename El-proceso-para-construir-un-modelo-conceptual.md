@@ -104,3 +104,7 @@ El proceso se compone de los siguientes pasos:
        Verificar si se pueden generar todos los listados y reportes.
        
        Verificar que no haya información extra.
+
+### Fuentes
+
+- [Slides de la clase](https://docs.google.com/presentation/d/1nDRAX6mNsMsN4iZMXiHrBkIP6Rs6oLhW2ROFkjRljO8/edit?usp=sharing)
