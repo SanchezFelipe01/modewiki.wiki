@@ -37,26 +37,27 @@ Una vez ha sido construido el modelo conceptual se tienen los elementos necesari
 | juanjose@hotmail.com | Juan José Valencia |
 | felipe@outlook.com | Luis Felipe Sanchez |
 
-**tabla dispositivo**
-
-| tipo |
-| ----------- | 
-| ESTEREO |
-| MOVIL | 
-
 **tabla cuenta**
 
-| usuario | contraseña | tipo | id |
-| ----------- | ----------- | ----------- | ----------- |
-| backtojuan | juanjose2002 | GRATIS | P001 |
-| sanchezfelipe | felipe2001 | PREMIUM | P027 |
+| usuario | contraseña | tipo |
+| ----------- | ----------- | ----------- |
+| backtojuan | juanjose2002 | GRATIS |
+| sanchezfelipe | felipe2001 | PREMIUM | 
 
 **tabla vinculacion**
 
-| email | usuario | tipo |
+| email | usuario |
+| ----------- | ----------- |
+| juanjose@hotmail.com | backtojuan |
+| felipe@outlook.com | sanchezfelipe |
+
+**tabla dispositivo**
+
+| tipo | email | usuario |
 | ----------- | ----------- | ----------- | 
-| juanjose@hotmail.com | backtojuan | ESTEREO | 
-| felipe@outlook.com | sanchezfelipe | MOVIL |
+| ESTEREO | juanjose@hotmail.com | backtojuan |
+| MOVIL | felipe@outlook.com | sanchezfelipe |
+
 
 ### Relación binaria recursiva
 
