@@ -34,6 +34,8 @@ Debido a la estructura propia de la notación se integrarán los temas de __Rela
    notación no permite relaciones n-arias ni que las relaciones posean atributos. Si se llega presentar alguno de los dos 
    casos, dicha relación se debe convertir en una entidad.
 
+   La siguiente imagen muestra la relación __De 1 mandatorio a muchos opcional__ entre las entidades __Cuenta__ y __PlayList.__ La cuenta es mandatoria debido a que se necesita de una para poder crear playlists.
+
      ![Relacion](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/CF_relacion.jpg)
 
    Esta relación es una de __1 mandatoria a muchos opcional__, donde la cuenta es la entidad mandatoria.
