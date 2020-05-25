@@ -74,3 +74,10 @@ el caso de tablas y atributos.
 anterior, y el tercero corresponderá al nombre del campo sobre el cual se está creando el
 constraint. Por último, si el tipo de constraint es primary key, el segundo componente
 corresponde al nombre de la tabla sobre la cual se está creando el constraint. 
+
+### Fuentes
+
+- [Estándares de nombrado - Universidad de los andes](https://profesores.virtual.uniandes.edu.co/~isis2304/dokuwiki/lib/exe/fetch.php?media=tutoriales:estandares_de_nombramiento_de_objetos_en_una_bd.pdf)
+- [Guías para SQL](https://blog.sqlauthority.com/i/dl/SQLServerGuideLines.pdf)
+- [Buenas prácticas para el diseño de bases de datos](https://videlcloud.wordpress.com/2017/03/05/buenas-practicas-para-el-diseno-de-base-de-datos/)
+- [Estándares de diseño de bases de datos](http://static.aytoroquetas.org/public/documentos/juntas_gobierno/158_estandaresbds.pdf)
