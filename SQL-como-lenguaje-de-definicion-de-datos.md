@@ -16,7 +16,7 @@ __SQL__ es un lenguaje que presenta facilidades como:
 
    * __Es un lenguaje declarativo:__ El anterior punto se puede considerar como consecuencia de este. Ser un lenguaje declarativo significa que debemos decirle a __SQL__ lo que queremos que haga, más no como hacerlo. El lenguaje se encarga de llevar a cabo la instrucción que se le proporcionó "por debajo de la mesa".
 
-   * __Optimización:__ __SQL__ posee un sistema de indexado que agiliza el proceso de consulta de información. Aunque este indexado puede volver lentos otros procesos como la actualización, los motores de bases de datos definen si usar o no el acceso por medio de indices.
+   * __Optimización:__ __SQL__ posee mecanismos para optimizar sus operaciones de consulta, actualización, inserción, etc. 
 
    * __Tipos de valores:__ A la hora de definir los atributos a parte de su nombre se debe especificar el tipo de dato. __SQL__ soporta una gran variedad de tipos de datos, los más comunes son:
 
