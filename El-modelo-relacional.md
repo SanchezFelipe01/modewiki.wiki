@@ -71,3 +71,8 @@ Retomando el ejemplo ya mencionado, imagínese que el correo electrónico fuera 
         Tenga cuidado a la hora de elegir el tipo de sus atributos porque puede ser perjudicial en un futuro.
 
         Elija sus dominios de acuerdo a las necesidades que disponga.
+
+### Fuentes
+
+- [Slides de la clase](https://docs.google.com/presentation/d/14HqD9ogZPHNEI7t-gEIC3bbf_QNYCWPapPFbx9CF__Y/edit?usp=sharing)
+- [Teorey T. Lightstone S. Nadeau T. Jagadish H.V. _Database modeling and design: logical design_ ,quinta edición, 1998. Cap 4](https://drive.google.com/open?id=1g1EifPE89DZSEpJPR4vgQyF1X1IK8AIo)
