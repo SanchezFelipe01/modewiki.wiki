@@ -27,7 +27,7 @@ Canción={nombre_canción, género, duración, fecha_publicación,**id_playlist*
 | Atributo | Nombre Dominio | Significado | Definición |
 | ----------- | ----------- | ----------- | ----------- |
 | email | EmailPersonas | conjunto de las posibles direcciones de email de una persona que va a crear una cuenta | CHARACTER, size 30|
-| nombre_persona | NombrePersonas | conjunto de los posibles nombres de una persona que va a crear una cuenta | CHARACTER, size 30 |
+| nombre_persona | NombrePersonas | conjunto de los posibles nombres de una persona que va a crear una cuenta | ALPHANUMERIC, size 30 |
 | tipo_dispositivo | TipoDispositivos | conjunto de los posibles tipos de dispositivo que una persona puede vincular con su cuenta | CHARACTER, size 30, valores: { ESTEREO, MOVIL, TV }|
 | tipo_cuenta | TipoCuentas | conjunto de los posibles tipos de cuentas que un usuario puede tener | CHARACTER, size 30, values: { PREMIUM, GRATIS }
 | contraseña | ContraseñaCuentas | conjunto de las posibles contraseñas que un usuario puede definir para iniciar sesión con una cuenta | ALPHANUMERIC, size 30 |
@@ -41,4 +41,78 @@ Canción={nombre_canción, género, duración, fecha_publicación,**id_playlist*
 | nombre_artista | NombreArtistas | conjunto de los posibles nombres artísticos que un artista puede tener | CHARACTER, size 30 |
 | nombre | NombrePersonas | conjunto de los posibles nombres de una persona que va a crear una cuenta | CHARACTER, tamaño 30 |
 
+***
+
 ## Tablas
+
+**tabla persona**
+
+| email_seguido | nombre_persona | email |
+| ----------- | ----------- | ----------- | 
+| juanjose@hotmail.com | Juan José Valencia | felipe@outlook.com | 
+| felipe@outlook.com | Luis Felipe Sanchez | juanjose@hotmail.com |
+| linasalinas@gmail.com | Lina Johanna Salinas | juanjose@hotmail.com |
+| nataisa26@yahoo.com | Natalia Isabel González | felipe@outlook.com |
+| danielFer@correo.icesi.edu.co | Daniel Alejandro Fernandez | linasalinas@gmail.com |
+
+**tabla dispositivo**
+
+| tipo_dispositivo | email | usuario |
+| ----------- | ----------- | ----------- | 
+| ESTEREO | juanjose@hotmail.com | backtojuan |
+| MOVIL | felipe@outlook.com | sanchezfelipe |
+| MOVIL | linasalinas@gmail.com | linasalinasd7 |
+| TV | nataisa26@yahoo.com | nata_isa |
+| ESTEREO | danielFer@correo.icesi.edu.co | daniFernan |
+
+**tabla vinculación**
+
+| email | usuario |
+| ----------- | ----------- |
+| juanjose@hotmail.com | backtojuan |
+| felipe@outlook.com | sanchezfelipe |
+| linasalinas@gmail.com | linasalinasd7 |
+| nataisa26@yahoo.com | nata_isa |
+| danielFer@correo.icesi.edu.co | daniFernan |
+
+**tabla cuenta**
+
+| usuario | contraseña | tipo_cuenta |
+| ----------- | ----------- | ----------- |
+| backtojuan | juanjose2002 | GRATIS |
+| sanchezfelipe | felipe2001 | PREMIUM | 
+| linasalinasd7 | nana777 | PREMIUM |
+| nata_isa | gonza1999 | GRATIS |
+| daniFernan | kiminonawa | GRATIS |
+
+**tabla playlist**
+
+| id_playlist | nombre_playlist | usuario |
+| ----------- | ----------- | ----------- |
+| P001 | Kpop essentials | backtojuan |
+| P027 | pop favorites | sanchezfelipe |
+| P013 | ballads | linasalinasd7 |
+| P115 | Morat favs | nata_isa |
+| P502 | myPlaylist | daniFernan |
+
+**tabla artista**
+
+| nombre_artista |
+| ----------- | 
+| Itzy |
+| DNCE |
+| Tones and I |
+| Morat |
+| Tom Oddell |
+
+**tabla canción**
+
+| nombre_canción | género | duración | id_playlist | nombre_artista |
+| ----------- | ----------- | ----------- | ----------- | ----------- | 
+| ICY | k-pop | 400 | P001 | Itzy |
+| Toothbrush | 250 | P027 | DNCE |
+| Dance Monkey | 325 | P013 | Tones and I |
+| Suerte | 415 | P115 | Morat |
+| Another Love | 210 | P502 | Tom Oddell |
+
+
