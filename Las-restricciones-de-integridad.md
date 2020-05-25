@@ -16,3 +16,8 @@ En términos generales las restricciones de integridad son:
 4. **Multiplicidad**: define la cantidad de instancias que puede referenciar cada tupla. Esta restricción es creada por el diseñador y permite asegurar una fidelidad del modelo con la realidad.
 
 5. **Restricciones generales**: restricciones adicionales definidas por los usuarios y los administradores de las bases de datos. Estas restricciones por lo general incluyen especificaciones de valores puntuales relacionados con la definición de dominios.
+
+### Fuentes
+
+- [Teorey T. Lightstone S. Nadeau T. Jagadish H.V. _Database modeling and design: logical design_ ,quinta edición, 1998. Cap 4](https://drive.google.com/open?id=1g1EifPE89DZSEpJPR4vgQyF1X1IK8AIo)
+- [Stackoverflow](https://es.stackoverflow.com/questions/28696/oracle-clave-primaria-vs-clave-única-vs-Índice-único  )
