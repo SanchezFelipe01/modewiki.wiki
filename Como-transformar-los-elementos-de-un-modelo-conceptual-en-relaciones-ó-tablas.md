@@ -14,17 +14,34 @@ Una vez ha sido construido el modelo conceptual se tienen los elementos necesari
 
 **tabla cuenta**
 
-| usuario | contraseña | tipo | id |
+| usuario | contraseña | tipo_cuenta | id_playlist |
 | ----------- | ----------- | ----------- | ----------- |
 | backtojuan | juanjose2002 | GRATIS | P001 |
 | sanchezfelipe | felipe2001 | PREMIUM | P027 |
 
 **tabla playlist**
 
-| id | nombre | usuario |
+| id_playlist | nombre_playlist | usuario |
 | ----------- | ----------- | ----------- |
 | P001 | Kpop essentials | backtojuan |
 | P027 | pop favorites | sanchezfelipe |
+
+![https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/BinaryRelationship2.JPG](BinaryRelationship2)
+
+**tabla artista**
+
+| nombre_artista | 
+| ----------- |
+| TWICE |
+| Ariana Grande |
+
+**tabla canción**
+
+| nombre_cancion | genero | duracion | nombre_artista | fecha_publicación |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| FANCY | k-pop | 300 | TWICE | 14/02/2019 |
+| No Tears Left To Cry | pop | 250 | Ariana Grande | 21/04/2018 |
+
 
 ### Relación n-aria (ternaria)
 
@@ -32,14 +49,14 @@ Una vez ha sido construido el modelo conceptual se tienen los elementos necesari
 
 **tabla persona**
 
-| email | nombre |
+| email | nombre_persona |
 | ----------- | ----------- |
 | juanjose@hotmail.com | Juan José Valencia |
 | felipe@outlook.com | Luis Felipe Sanchez |
 
 **tabla cuenta**
 
-| usuario | contraseña | tipo |
+| usuario | contraseña | tipo_cuenta |
 | ----------- | ----------- | ----------- |
 | backtojuan | juanjose2002 | GRATIS |
 | sanchezfelipe | felipe2001 | PREMIUM | 
@@ -53,7 +70,7 @@ Una vez ha sido construido el modelo conceptual se tienen los elementos necesari
 
 **tabla dispositivo**
 
-| tipo | email | usuario |
+| tipo_dispositivo | email | usuario |
 | ----------- | ----------- | ----------- | 
 | ESTEREO | juanjose@hotmail.com | backtojuan |
 | MOVIL | felipe@outlook.com | sanchezfelipe |
@@ -65,7 +82,7 @@ Una vez ha sido construido el modelo conceptual se tienen los elementos necesari
 
 **tabla persona**
 
-| email_seguido | nombre | email |
+| email_seguido | nombre_persona | email |
 | ----------- | ----------- | ----------- | 
 | juanjose@hotmail.com | Juan José Valencia | felipe@outlook.com | 
 | felipe@outlook.com | Luis Felipe Sanchez | juanjose@hotmail.com |
@@ -76,14 +93,14 @@ Una vez ha sido construido el modelo conceptual se tienen los elementos necesari
 
 **tabla playlist**
 
-| id | nombre |
+| id_playlist | nombre_playlist |
 | ----------- | ----------- |
 | P001 | Kpop essentials |
 | P027 | pop favorites |
 
 **tabla cancion**
 
-| nombre | genero | duracion | id |
+| nombre_cancion | genero | duracion | id_playlist |
 | ----------- | ----------- | ----------- | ----------- |
 | FANCY | k-pop | 300 | P001 | 
 | No Tears Left To Cry | pop | 250 | P027 | 
