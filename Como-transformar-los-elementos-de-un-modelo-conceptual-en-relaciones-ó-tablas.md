@@ -8,6 +8,8 @@ Una vez ha sido construido el modelo conceptual se tienen los elementos necesari
 
 3. Tabla SQL derivada de una relación con todas las llaves foráneas de todas las entidades en la relación: este tipo de transformación ocurre en relaciones binarias, binarias recursivas y relaciones n-arias con cardinalidad "muchos a muchos". 
 
+***
+
 ### Relación binaria
 
 ***
