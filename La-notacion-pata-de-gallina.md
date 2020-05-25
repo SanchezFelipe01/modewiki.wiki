@@ -1,11 +1,13 @@
-## La notación Pata de Gallina
+# La notación Pata de Gallina
 
 La notación pata de gallina es ampliamente conocida y es usada principalmente en productos Oracle. Su nombre se debe a la forma como denota la cardinalidad en sus relaciones.
+
+Al igual que en la [Notación de Chen](https://github.com/SanchezFelipe01/modewiki/wiki/La-notacion-de-chen) se usará el ejemplo de la plataforma de música online __Spotify__
 
 1. ### Entidades
 
    Al igual que la notación de Chen, las entidades se representan mediante rectángulos, con la diferencia de que el nombre 
-   de la entidad va centrado en la parte superior de la figura. 
+   de la entidad va centrado en la parte superior de la figura. La entidad __Cuenta__ (sin atributos aun) se pinta de la siguiente manera:
 
      ![Entidad](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/CF_entidad.jpg)
    
@@ -20,6 +22,8 @@ La notación pata de gallina es ampliamente conocida y es usada principalmente e
      ![Entidad-atributos](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/CF_entidad-atributos.jpg)
 
    La presencia del atributo __*usuario__ significa que la entidad es _fuerte_ debido a que hay una _llave primaria._
+
+   En este ejemplo, las canciones son __entidades débiles__ ya que el nombre no les basta para identificarse de manera única (necesitan del artista). 
 
 ***
 Debido a la estructura propia de la notación se integrarán los temas de __Relaciones, Cardinalidad y Participación__ en el siguiente apartado
