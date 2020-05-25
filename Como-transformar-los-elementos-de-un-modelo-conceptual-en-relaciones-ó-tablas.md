@@ -1,4 +1,4 @@
-Una vez ha sido construido el modelo conceptual se tienen los elementos necesarios para empezar con la transformación del mismo hacia las tablas SQL. Dicha transformación puede ser descrita por los tres tipos de tablas que esta produce (la ilustración de cada situación se hará basada en el modelo conceptual construido previamente usando SQL con la ayuda de la herramienta datamodeler de Oracle y teniendo solo en cuenta las relaciones de manera separada, no global):
+Una vez ha sido construido el modelo conceptual se tienen los elementos necesarios para empezar con la transformación del mismo hacia las tablas SQL. Dicha transformación puede ser descrita por los tres tipos de tablas que esta produce (la ilustración de cada situación se hará basada en el modelo conceptual construido previamente usando SQL y teniendo solo en cuenta las relaciones de manera separada, no global (se puede más acerca de la visión global del modelo en el [modelo relacional](https://github.com/SanchezFelipe01/modewiki/wiki/El-proceso-para-representar-una-base-de-datos-en-el-modelo-relacional))):
 
 ![Modelo ER](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/modeloER.jpg)
 
@@ -26,7 +26,7 @@ Una vez ha sido construido el modelo conceptual se tienen los elementos necesari
 | P001 | Kpop essentials | backtojuan |
 | P027 | pop favorites | sanchezfelipe |
 
-![https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/BinaryRelationship2.JPG](BinaryRelationship2)
+![BinaryRelationship2](https://github.com/SanchezFelipe01/modewiki/blob/master/Resources/BinaryRelationship2.JPG)
 
 **tabla artista**
 
